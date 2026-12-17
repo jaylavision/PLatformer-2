@@ -1,0 +1,1018 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw" at "2026-12-17T02:34:31.6671285Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32456 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-17T02:34:31Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 42508, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              861e2fd2db074a6b9e2bad484404e298
+  Correlation Id:          44b1f56ee2ada5cb358db2d728700e17
+  External correlation Id: 3627787099408290590
+  Machine Id:              Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rainw" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw-notifications" at "2026-12-17T02:34:31.7339602Z"
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW0
+-projectPath
+C:/Users/rainw/Desktop/unity projects/platformer 2
+-logFile
+Logs/AssetImportWorkerHW0.log
+-srvPort
+57740
+-parentPid
+44220
+-analyticsCloudUserId
+anonymous
+-analyticsCloudProjectId
+83ca183f-05da-4a4c-bc13-d422cab79028
+-analyticsLocalProjectId
+6886a5ee5f25e7443a065771f78682d3
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+90d477c0156a11957152da995168684eeae1215f
+-cbmMachineId
+Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+-licensingIpc
+LicenseClient-rainw
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+15
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/rainw/Desktop/unity projects/platformer 2
+C:/Users/rainw/Desktop/unity projects/platformer 2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [34904]  Target information:
+
+Player connection [34904]  * "[IP] 192.168.1.143 [Port] 0 [Flags] 2 [Guid] 4142545946 [EditorId] 4142545946 [Version] 1048832 [Id] WindowsEditor(7,wandamaximoff) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [34904] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [34904] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: cfdc57d98483fcb666522cad0442de31
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 4.43 ms, found 5 plugins.
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rainw/Desktop/unity projects/platformer 2/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Laptop GPU (ID=0x2860)
+    Vendor:          NVIDIA
+    VRAM:            7948 MB
+    App VRAM Budget: 7180 MB
+    Driver:          32.0.16.2124
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56648
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.004698 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.850 seconds
+Domain Reload Profiling: 1891ms
+	BeginReloadAssembly (265ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (29ms)
+	initialDomainReloadingComplete (140ms)
+	LoadAllAssembliesAndSetupDomain (597ms)
+		LoadAssemblies (255ms)
+		TypeCache.Refresh (404ms)
+			TypeCache.ScanAssembly (377ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (851ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (197ms)
+			ProcessInitializeOnLoadAttributes (174ms)
+			ProcessInitializeOnLoadMethodAttributes (347ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2476042017699-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 6.47 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.671 seconds
+Domain Reload Profiling: 3625ms
+	BeginReloadAssembly (447ms)
+		DisableScriptedObjects (16ms)
+		CreateAndSetChildDomain (59ms)
+	RebuildCommonClasses (14ms)
+	RebuildNativeTypeToScriptingClass (31ms)
+	initialDomainReloadingComplete (164ms)
+	LoadAllAssembliesAndSetupDomain (1297ms)
+		LoadAssemblies (743ms)
+		TypeCache.Refresh (330ms)
+			TypeCache.ScanAssembly (302ms)
+		AnalyzeDomain (162ms)
+			BuildScriptInfoCaches (151ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1672ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (3ms)
+			BeforeProcessingInitializeOnLoad (185ms)
+			ProcessInitializeOnLoadAttributes (712ms)
+			ProcessInitializeOnLoadMethodAttributes (399ms)
+			AfterProcessingInitializeOnLoad (17ms)
+		AwakeInstancesAfterBackupRestoration (13ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 4.91 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7517 unused Assets / (6.9 MB). Loaded Objects now: 8502.
+Memory consumption went from 376.3 MB to 369.4 MB.
+Total: 14.364300 ms (FindLiveObjects: 1.453400 ms CreateObjectMapping: 0.507800 ms MarkObjects: 9.068500 ms  DeleteObjects: 2.925100 ms)
+
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 5.13 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.687 seconds
+Domain Reload Profiling: 3278ms
+	BeginReloadAssembly (493ms)
+		DisableScriptedObjects (27ms)
+		CreateAndSetChildDomain (108ms)
+	RebuildCommonClasses (17ms)
+	RebuildNativeTypeToScriptingClass (33ms)
+	initialDomainReloadingComplete (146ms)
+	LoadAllAssembliesAndSetupDomain (900ms)
+		LoadAssemblies (776ms)
+		TypeCache.Refresh (16ms)
+		AnalyzeDomain (15ms)
+			ResolveRequiredComponents (9ms)
+	FinalizeReload (1688ms)
+		SetupLoadedEditorAssemblies (0ms)
+			LogAssemblyErrors (4ms)
+			InitializePlatformSupportModulesInManaged (3ms)
+			BeforeProcessingInitializeOnLoad (292ms)
+			ProcessInitializeOnLoadAttributes (717ms)
+			ProcessInitializeOnLoadMethodAttributes (166ms)
+			AfterProcessingInitializeOnLoad (16ms)
+		AwakeInstancesAfterBackupRestoration (37ms)
+Refreshing native plugins compatible for Editor in 7.40 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7515 unused Assets / (5.6 MB). Loaded Objects now: 8506.
+Memory consumption went from 367.3 MB to 361.6 MB.
+Total: 13.497800 ms (FindLiveObjects: 1.011300 ms CreateObjectMapping: 0.406500 ms MarkObjects: 8.991900 ms  DeleteObjects: 2.684600 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8506.
+Memory consumption went from 365.0 MB to 362.0 MB.
+Total: 6.079200 ms (FindLiveObjects: 0.384000 ms CreateObjectMapping: 0.132700 ms MarkObjects: 4.997500 ms  DeleteObjects: 0.297500 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.3047382Z
+  Time since last request: 176461.7615497999941 seconds.
+  importAddress: GUID: cc9cb18e63c5c9a4cb381e0a76a415ab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cc9cb18e63c5c9a4cb381e0a76a415ab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cc9cb18e63c5c9a4cb381e0a76a415ab' -> (Import Result ID: 'e22b8c9d02a4e5f39257ea67c9784cc5') in 0.167 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=03e798075f9cdc079735e0c404fc1cbb DependenciesID=b7633e3f1e088a10134cc3d463bb8c06 StaticDependenciesID=10a4dbe7040a7fbf8204d6dc3b6d02f5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 66
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.4929847Z
+  Time since last request: 0.0071407 seconds.
+  importAddress: GUID: 6f4a7734496e96947ad2ecf66280b1d4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6f4a7734496e96947ad2ecf66280b1d4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6f4a7734496e96947ad2ecf66280b1d4' -> (Import Result ID: 'cf7833b9d840485a3063579ef3a7b6fc') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9aeb610439df1cecb0dc5db9d03f9f72 DependenciesID=accf07b790bb02127a18b04e34d1e288 StaticDependenciesID=46363aa5261ea8bad3c6f9de7014059e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.5169701Z
+  Time since last request: 0.0003884 seconds.
+  importAddress: GUID: 8990ef29331235d428bb634eac4c11ec - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8990ef29331235d428bb634eac4c11ec - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8990ef29331235d428bb634eac4c11ec' -> (Import Result ID: 'e5efd13ab0c7052e919199e8ada2080d') in 0.019 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e41673c3f6dab8c212a48ff8dac8963d DependenciesID=7adc72393a122f0e7a76e16bee6861e9 StaticDependenciesID=a1f5456480852e96a070eeb8de1ee274 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 26
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.5518273Z
+  Time since last request: 0.000337 seconds.
+  importAddress: GUID: 2aa31c00afd24e8488869c49ef55898c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2aa31c00afd24e8488869c49ef55898c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2aa31c00afd24e8488869c49ef55898c' -> (Import Result ID: 'e5d3dd70648e17c2da82ff24a2d773a0') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=56b2c241435dadda388c6de2f7765f78 DependenciesID=96bd226c3b549d3f3f99526506bddfd2 StaticDependenciesID=0bd3ee217baa4b4be64bfad2f8bc4fc2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.5868329Z
+  Time since last request: 0.0003094 seconds.
+  importAddress: GUID: 8cdac4c35fa76ba488d83802e331b74b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8cdac4c35fa76ba488d83802e331b74b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8cdac4c35fa76ba488d83802e331b74b' -> (Import Result ID: '6a06f45232d0da6ba825f94e9ddd4340') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c194e09d55a0bbbdfbfddb07201cb701 DependenciesID=547ed27b4474321e9080470f1367cb09 StaticDependenciesID=86ad191ea90b7542d4c71daffe460677 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.613522Z
+  Time since last request: 0.0002879 seconds.
+  importAddress: GUID: 34b214fcca37b4c49ab9c35f3055df6b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 34b214fcca37b4c49ab9c35f3055df6b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 34b214fcca37b4c49ab9c35f3055df6b' -> (Import Result ID: 'd1a348940bbccb23787afd32aba85237') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4fad1984b3d9c9f845130bc820edfc26 DependenciesID=b9caa849dd866a6ff475bbb863c247f5 StaticDependenciesID=7640e9182e76220115c65a0e852a731e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.633658Z
+  Time since last request: 0.0003878 seconds.
+  importAddress: GUID: 6e317827db173f740b6c5a42bd20d909 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6e317827db173f740b6c5a42bd20d909 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6e317827db173f740b6c5a42bd20d909' -> (Import Result ID: '263c864f08a5aee67b1b8d33411e2f83') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b0d6cb3ae8473bf956772ea3bced1cc5 DependenciesID=7d46177cc511c6af84cd73a0966a8b58 StaticDependenciesID=7a4cc66ec0b298b67600cf26dca44093 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.6506988Z
+  Time since last request: 0.0003515 seconds.
+  importAddress: GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3b3b9c278ea0c04468a13a9a887e291b' -> (Import Result ID: '25da0bb4b41e28dcda72e22f4e42670e') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca61b6f2c5ddb94bc899731fa8ec06ab DependenciesID=de15d8f7f1bdf7aba8bac54cb4fe3245 StaticDependenciesID=9c41effe9ba766496c90855bbfd55a79 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.6771556Z
+  Time since last request: 0.0005058 seconds.
+  importAddress: GUID: 12fb84a1e104d804aa3869ad6ebb3056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 12fb84a1e104d804aa3869ad6ebb3056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 12fb84a1e104d804aa3869ad6ebb3056' -> (Import Result ID: '39d8f8d93f2ab6454d395eccbb47ecb3') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=af4fe80c787e284c723a277177b84452 DependenciesID=8e3965c0aaafb552ad89172835fbbdd3 StaticDependenciesID=edad5c43b0828ab4641895bb5abec706 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.6998214Z
+  Time since last request: 0.0003121 seconds.
+  importAddress: GUID: 3e82177e836100b4f82599eae091bbf3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3e82177e836100b4f82599eae091bbf3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3e82177e836100b4f82599eae091bbf3' -> (Import Result ID: '70f75f53904ce7b44673ec2469a620ea') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=23d3295f4e2cf29f8e01d51aaee32b88 DependenciesID=2a501dc1a0b3d111bb3b9f57edb3b8a9 StaticDependenciesID=e3df3fc34ed8c1910174d9f08618cc51 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.7181906Z
+  Time since last request: 0.0004311 seconds.
+  importAddress: GUID: 1988e737d1a38b74ca5a6693b0388056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1988e737d1a38b74ca5a6693b0388056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1988e737d1a38b74ca5a6693b0388056' -> (Import Result ID: 'c5fe9afb50641c16c357bd982b7a64c5') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb0f74577f50a9346a34f77e1f98624a DependenciesID=fa2c71a0e158351a444abd2c66199039 StaticDependenciesID=cb6dabbbf3dabcbe6d37dec82ac437ee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.7394907Z
+  Time since last request: 0.0004524 seconds.
+  importAddress: GUID: f4dfd218f27b1194da8cc2f4390b0c4a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f4dfd218f27b1194da8cc2f4390b0c4a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f4dfd218f27b1194da8cc2f4390b0c4a' -> (Import Result ID: '053c964d0aad7518120795a9d9415924') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=36c74b7ebce4cc369fb8aeb6bb4900a1 DependenciesID=6abc2b463d1e6385a6befe8b02d3570c StaticDependenciesID=2434c9ff010aba9b4ce7ab1ebb06406f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.7610281Z
+  Time since last request: 0.000367 seconds.
+  importAddress: GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiJump.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiJump.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5641c884aaf9f9340bc8b2c9d7b2638f' -> (Import Result ID: 'fb1d2feda4fb1ae6306f811322fd5f2c') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3323cfb1204f7e7e6f924bb3d0d37228 DependenciesID=a63e06cd94eef2297f757e4afcb12f39 StaticDependenciesID=2bafff97cfc08f3b1237cd5ca2ed9c5e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.7851855Z
+  Time since last request: 0.0003005 seconds.
+  importAddress: GUID: 29ac2872c99c159499c8629c394bd1f0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 29ac2872c99c159499c8629c394bd1f0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 29ac2872c99c159499c8629c394bd1f0' -> (Import Result ID: '376a3939643652155d74449f42d369e9') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=09cdedc9eed79a649300355a857244af DependenciesID=99dfbed99f88cfdd6df5a8252bf20e34 StaticDependenciesID=8d76c445cc6127ee825ac4a00d02d18f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.8038263Z
+  Time since last request: 0.0003633 seconds.
+  importAddress: GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: edd176722014b0c40971f5deabbfd2bc' -> (Import Result ID: 'e08d744475eabdc744e2b07b62367326') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ede57cb092240f4f95425eae0c0f833 DependenciesID=793a76c35729f68b66d961f4c1d74bbb StaticDependenciesID=2daa64099b0e221399d32579fe14c181 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.8186772Z
+  Time since last request: 0.0004438 seconds.
+  importAddress: GUID: 771992a8378034841b6d152614824cc7 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 771992a8378034841b6d152614824cc7 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 771992a8378034841b6d152614824cc7' -> (Import Result ID: '9f54eac67935ff75bdaf614b9d0258b4') in 0.016 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3c9cdba6931674903b407f866fdf99bd DependenciesID=bf259d17b1298f6cff036325364b451d StaticDependenciesID=e9678a7d7c2d772eb231982522507a47 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 26
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.8483965Z
+  Time since last request: 0.0003507 seconds.
+  importAddress: GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: db24bba6ee87ff34f8bf767e48606cad' -> (Import Result ID: '52565695eceacc07659c6755a486e09d') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eabc7e668d017f06f01529f24f1127a7 DependenciesID=9a1f21f109ca411516a8ca5cd1b3180f StaticDependenciesID=6528fd63632ab69500e1abf6cc431231 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.8689028Z
+  Time since last request: 0.0003941 seconds.
+  importAddress: GUID: fa4515fa1b86c704190d2e88297a0a8b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: fa4515fa1b86c704190d2e88297a0a8b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: fa4515fa1b86c704190d2e88297a0a8b' -> (Import Result ID: '9982868f70995fcfb5f53c8677de3d46') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ca40dd93fa34756c0d0c7f7156ef3b2 DependenciesID=2963a51643fc85bf0f18819ee046a194 StaticDependenciesID=eeda2c1887dade6e2428a0ce51996828 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.8888226Z
+  Time since last request: 0.0003819 seconds.
+  importAddress: GUID: f8bcad36fb12e6c4998ce7a8b0c782e0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f8bcad36fb12e6c4998ce7a8b0c782e0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f8bcad36fb12e6c4998ce7a8b0c782e0' -> (Import Result ID: '98913c0d861d2f037ec943e005cca3b2') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=9433bcf418a8bcf77507507901a372af DependenciesID=c6f6b35ee1ec1d69b5a97e70fa1e86f2 StaticDependenciesID=0fa26857288e312e212780bb6fd6d9cb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.9028638Z
+  Time since last request: 0.0004653 seconds.
+  importAddress: GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiWalk.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiWalk.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 97e2805bd9c54184b8a4b981c4507f8d' -> (Import Result ID: '695f96cdf378425fe59b940a25df1a5b') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c0f3b05b647776da81562e2308b8e39f DependenciesID=c4a179e4928f5eebb9947be747df6867 StaticDependenciesID=2e773b995b224882ae0f934749b87632 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.9238386Z
+  Time since last request: 0.0004028 seconds.
+  importAddress: GUID: bd8a20b1a43460b49bd5f7195a4d174f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: bd8a20b1a43460b49bd5f7195a4d174f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: bd8a20b1a43460b49bd5f7195a4d174f' -> (Import Result ID: '46072b2eed5cff461bc46d1343897c9f') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=be9600c5c6660ed7213c3f17b9355b62 DependenciesID=51b91e57e7a206d9d8a382bc767ae870 StaticDependenciesID=35d1d9cf47d03c56f70cf1cfb3309c6f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.9494032Z
+  Time since last request: 0.0002872 seconds.
+  importAddress: GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 02aec1944dd968b4da06cd2c3207fef9' -> (Import Result ID: '0d519d07f1dde9139b65c9e979f8ad6e') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=42576f7d36ea5d78827c0cd59d241de9 DependenciesID=cfe80fe77dcacb38c1a0cf2c513e6cbe StaticDependenciesID=334d76e9a2ef08f5d26e94ed4f499b04 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.9637707Z
+  Time since last request: 0.0004314 seconds.
+  importAddress: GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7c711962f1edb1d40aee9cc7b6fe1fce' -> (Import Result ID: '44f0c56cc452ea9dc17da7c57a6a0a09') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=49d57ce70ffdd47345abdb2b18499c62 DependenciesID=4477cfb92f02f435c2aad0fe3ac6be6a StaticDependenciesID=c7b402c57e8032e950702131e0c918b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.9834989Z
+  Time since last request: 0.0003663 seconds.
+  importAddress: GUID: 7957cac18927aa94dbffb26323bc7e10 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/yeti.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7957cac18927aa94dbffb26323bc7e10 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/yeti.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7957cac18927aa94dbffb26323bc7e10' -> (Import Result ID: 'c515ce3e1713b77f35cf64d23a6c2298') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2f01d908f18c869455789a8a1d84f351 DependenciesID=7775dfef798ad7b47619d6519b076c2c StaticDependenciesID=71cc306606bffbb61ed3a00ee792d823 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:18.9993725Z
+  Time since last request: 0.000494 seconds.
+  importAddress: GUID: 65d4fa4cb2e85f643942c11a519dabb4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 65d4fa4cb2e85f643942c11a519dabb4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 65d4fa4cb2e85f643942c11a519dabb4' -> (Import Result ID: '27627940fdd7eb0a7a4f507faa63f4fa') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=34d7d03c88217b53fb915a6bd9b30005 DependenciesID=4c277e60f8e52a5259a1fbb14c03038f StaticDependenciesID=86567dce83385660939df1e5138e6a8a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:20.8898017Z
+  Time since last request: 1.8755215 seconds.
+  importAddress: GUID: a0d6a5c628af6b54988a23802228b702 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a0d6a5c628af6b54988a23802228b702 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a0d6a5c628af6b54988a23802228b702' -> (Import Result ID: '948fad186647b3463609571bdfe65590') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3d9cbafe46f89cf73806c5473a5eff8 DependenciesID=f9c3c08f0189febcef042e0e85bcbffc StaticDependenciesID=9a67d6bee11d84babc691826e08be54c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:20.9154463Z
+  Time since last request: 0.0003323 seconds.
+  importAddress: GUID: 05a52a24bde641844a5b1f7da8d9f763 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 05a52a24bde641844a5b1f7da8d9f763 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 05a52a24bde641844a5b1f7da8d9f763' -> (Import Result ID: '7424d54d8130c5814bb3895d223059c1') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a818dc07d18ab4a65a59cc0af603e5e4 DependenciesID=3de522c6d12d8b1af455f1438d2f63f1 StaticDependenciesID=32eb98704c3cb09dcf73367b04119885 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:20.933985Z
+  Time since last request: 0.0003869 seconds.
+  importAddress: GUID: cdc68f2810f87b149b67bae963df0c45 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cdc68f2810f87b149b67bae963df0c45 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cdc68f2810f87b149b67bae963df0c45' -> (Import Result ID: '49c5775dd7b15a694e1cc3d8f24b8a4d') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ef0f3c05229238987a675fdfda62ed1d DependenciesID=83d787b4b9e8379967d33b8ed369888f StaticDependenciesID=8dfa0c8efa4cdceb55b4911c70ef21ee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:20.9533447Z
+  Time since last request: 0.0004422 seconds.
+  importAddress: GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c4b687816ea357f4aac49a627d15b3ea' -> (Import Result ID: '51f615e155f82203a34c8438d5457a0c') in 0.009 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0ff5ba7a0df99e07d287743cbbcdb2a4 DependenciesID=b7f89bbb8644b99b81626e4d410ea2dc StaticDependenciesID=af39d8b60067428b0f6e4d695cdcc87e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:20.9755666Z
+  Time since last request: 0.0003455 seconds.
+  importAddress: GUID: 7687635e00e538040b74e735a679ab84 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatFlyIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7687635e00e538040b74e735a679ab84 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatFlyIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7687635e00e538040b74e735a679ab84' -> (Import Result ID: 'ed3bfdea949ec6e455611485c38b4126') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0dfb3833e20ea0249e7dd646f0dec9a6 DependenciesID=bf5372f401ec6f553ce32ae37dca8a68 StaticDependenciesID=91f47e2735f6322dc890f6eb64435e92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:20.9983819Z
+  Time since last request: 0.0003258 seconds.
+  importAddress: GUID: 40da86297401cbf4095301f13c09904c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40da86297401cbf4095301f13c09904c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40da86297401cbf4095301f13c09904c' -> (Import Result ID: 'e508784077a6a17aa227940ebce5759b') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ddee7958e99a3dd370ce03ed29e8083 DependenciesID=d25779e40f0432279f4a4d9fc05b8f76 StaticDependenciesID=b49344d4ad9e84bc73ae28bc19efa40c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.019383Z
+  Time since last request: 0.0003542 seconds.
+  importAddress: GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea7fdeb58ad886247a183f955714e53b' -> (Import Result ID: '7157aa101dc5e19c5ad68b7ce495f5ba') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=0cc94cd5fb45791868a8d8737261641f DependenciesID=63abecdf4354802da9cd2f1023446adb StaticDependenciesID=517f9ef6b91f929b29f786408584cd2d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.038853Z
+  Time since last request: 0.0004856 seconds.
+  importAddress: GUID: 0d6a25d18589d0c4c8549e00bcd415b3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0d6a25d18589d0c4c8549e00bcd415b3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0d6a25d18589d0c4c8549e00bcd415b3' -> (Import Result ID: '8a6f93410de7d9796ad0a249c8568b15') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=93df4453e07d6a03d7be600accb3b3c8 DependenciesID=808fb57fa33d6fe6846f58dd25471444 StaticDependenciesID=807e68cafbf6be5122182d2ab608cd7d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.0581646Z
+  Time since last request: 0.0003956 seconds.
+  importAddress: GUID: c484a33c0860ce142a2198fd6bea201b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatSleep.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c484a33c0860ce142a2198fd6bea201b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatSleep.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c484a33c0860ce142a2198fd6bea201b' -> (Import Result ID: '7626da1f9160d5c815e3253891968011') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=65c8527f4b4baa95138cfc9ba6a8e2ed DependenciesID=4fa4c09f5ef7e638502a859c61ae6007 StaticDependenciesID=31467966aced1d1cd25c40eac1e909a6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.0785301Z
+  Time since last request: 0.0004554 seconds.
+  importAddress: GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b01b38381a64d54498ccaafccfadce7d' -> (Import Result ID: 'dd15913abe8a55b8a896d1b5adadd7fa') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=eb55a0f6437b1f2d8b4d7acb41935553 DependenciesID=1ec9d2b67d21b1f8eab7e42d6e4fe0b7 StaticDependenciesID=a7d9ed98a00cdaf9cc4a650aa4aca8e3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.1032487Z
+  Time since last request: 0.0003514 seconds.
+  importAddress: GUID: 3c27f952ed62b82488777221faf3cbd2 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/Bat 1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3c27f952ed62b82488777221faf3cbd2 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/Bat 1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3c27f952ed62b82488777221faf3cbd2' -> (Import Result ID: '170137b47a6dfe8cc86ef018b1137317') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=91170e653ed6d96bfd071ee27147f85a DependenciesID=317422a53603c2909834fd5de8466586 StaticDependenciesID=324be7e0f7df5c2b59602622f117ca42 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.1202367Z
+  Time since last request: 0.0004671 seconds.
+  importAddress: GUID: 7141061f4b5b2804ba54010b4344a3bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatFlyIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7141061f4b5b2804ba54010b4344a3bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatFlyIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7141061f4b5b2804ba54010b4344a3bc' -> (Import Result ID: '11ddaf9a71052519f1421a9332bf9fd4') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3ed402b7fa8ffa3095fba3197dadc35e DependenciesID=1122f36ae395f0ecb7747b49bc2a5d01 StaticDependenciesID=63a25137126fc95f80a2d0605c00e07d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.1418267Z
+  Time since last request: 0.0004925 seconds.
+  importAddress: GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 934e1b5cf10408f49b5eb1dfe8e9162e' -> (Import Result ID: 'd697b17c550d37c40b7fcb491fa33fd6') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dbf6193ea5ac773e76f786b5110d9baa DependenciesID=25c6d7ca72db7086b5085110f381c883 StaticDependenciesID=b90d1f144e698ed8ac4ba9f2cda967ce 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.1591682Z
+  Time since last request: 0.0004301 seconds.
+  importAddress: GUID: ae9dc769722a0a548a7cf8b6d2fff854 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ae9dc769722a0a548a7cf8b6d2fff854 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ae9dc769722a0a548a7cf8b6d2fff854' -> (Import Result ID: '97a2cd1d5ea2f763a118dfe59eae04bc') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=005474d663b61605cbdb974428affb99 DependenciesID=577e8d61879b0a45d102633a2cb1d4ad StaticDependenciesID=afee0d786743e8f21a10662598cba557 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.180192Z
+  Time since last request: 0.0004172 seconds.
+  importAddress: GUID: 9fb10a2f791c8b94483758a6c0363d67 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat 2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 9fb10a2f791c8b94483758a6c0363d67 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat 2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 9fb10a2f791c8b94483758a6c0363d67' -> (Import Result ID: '72d26d32c049e0fba72eebafe2ada204') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b3c29aa890ad998e9ec9b76414a09c8 DependenciesID=25e75a2b628f0f4ab1c51bd1982e1555 StaticDependenciesID=439e68f32ae2d3750204eda3f212a9bd 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.1994422Z
+  Time since last request: 0.0004156 seconds.
+  importAddress: GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e996459421ff92a48bfb0df17b9cc69f' -> (Import Result ID: '11af8c314cac159aeaa1045e96d6f55a') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4297c1496c4f8c0ae1058d9caf99c026 DependenciesID=e0de265384b38a4194e0828b2fa81616 StaticDependenciesID=da60b1f0beb2bd5d14b959b97a515e04 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.2179946Z
+  Time since last request: 0.0003695 seconds.
+  importAddress: GUID: 29280a086d2bca744877c4bcfd06ecab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 29280a086d2bca744877c4bcfd06ecab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 29280a086d2bca744877c4bcfd06ecab' -> (Import Result ID: '8334b7ef33b11326cb455980b824ac65') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8a167644251f27274a4b01bd06095df7 DependenciesID=c894ad26a6b75647f6fed2ce888165f7 StaticDependenciesID=8e27d65089f3e88b606718f27022df07 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.234311Z
+  Time since last request: 0.0005352 seconds.
+  importAddress: GUID: 3943d2a29a3407448bd8d5326a4b7775 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3943d2a29a3407448bd8d5326a4b7775 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3943d2a29a3407448bd8d5326a4b7775' -> (Import Result ID: '50e5f7682472abceceb442f98dbede55') in 0.014 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a5366e4fd9f97b10a061d289ef462f1d DependenciesID=073cdadbfab9eb97796bdbb5a7ebd5c8 StaticDependenciesID=845ec8ef57d6c8dd38d193ccb0f434f3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 20
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.262057Z
+  Time since last request: 0.0004156 seconds.
+  importAddress: GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5ea7a9c6039c0b6459aad7078bfaa852' -> (Import Result ID: 'd64e2c66fa34e85391708a1ca3682652') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2c34dc1546870b916da7c0e031d7d5c DependenciesID=2fa74d7cb1bd952348e1858645f0dcdf StaticDependenciesID=df539f750d3f7f6426889d2278bc8a0c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.2779402Z
+  Time since last request: 0.0005582 seconds.
+  importAddress: GUID: f061857aa931ae64482607f7dc0ccd7a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f061857aa931ae64482607f7dc0ccd7a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f061857aa931ae64482607f7dc0ccd7a' -> (Import Result ID: 'ccf43533ed99aa0d69978ed57a936d07') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8259fee1f6d561582661ece7283f7cca DependenciesID=eb3e92857629153291c2b10b940fd363 StaticDependenciesID=ac53c413682329588217c8ed14e5121a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.2976669Z
+  Time since last request: 0.0004261 seconds.
+  importAddress: GUID: e44b0dba87686ea47ba6d9d5b8b4da96 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e44b0dba87686ea47ba6d9d5b8b4da96 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e44b0dba87686ea47ba6d9d5b8b4da96' -> (Import Result ID: '026b07d5ec02d624ed18cf91d4b651a2') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a95031d4247b691e98ba80b149658f13 DependenciesID=f695d72e78065d97023412c2b7302052 StaticDependenciesID=fa65ec8e7a7a4d7a31591fc380749c44 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:21.3178191Z
+  Time since last request: 0.0004279 seconds.
+  importAddress: GUID: 1f784f662acce194ebaea1a9eb4ce577 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1f784f662acce194ebaea1a9eb4ce577 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1f784f662acce194ebaea1a9eb4ce577' -> (Import Result ID: '929047a07d5cb9be97f69827e9e7e786') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ebf55b7a46098a5349014f16593cfac6 DependenciesID=495f1e0d8d1c4fb8771a7ae8ab10382f StaticDependenciesID=e9fcc7f23e2c98965bae15c897de53be 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.7083587Z
+  Time since last request: 30.3728526 seconds.
+  importAddress: GUID: 05a52a24bde641844a5b1f7da8d9f763 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 05a52a24bde641844a5b1f7da8d9f763 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 05a52a24bde641844a5b1f7da8d9f763' -> (Import Result ID: '5cfa71d534883d5f89ff491c51dc79c9') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ab9d5f20a5cbca6dde39f89a10cc7792 DependenciesID=d1b0b93f5ac2de00b77ec026ad13a92e StaticDependenciesID=32eb98704c3cb09dcf73367b04119885 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.7336549Z
+  Time since last request: 0.0077122 seconds.
+  importAddress: GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c4b687816ea357f4aac49a627d15b3ea' -> (Import Result ID: '620d7fbfdc761d37fccc3633f464ef48') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5fc55fe354080f906194081c010d2c92 DependenciesID=5a79f93c8d6bf2b55c550b34ae420bbc StaticDependenciesID=af39d8b60067428b0f6e4d695cdcc87e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.7590801Z
+  Time since last request: 0.0003926 seconds.
+  importAddress: GUID: 7687635e00e538040b74e735a679ab84 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/BatFlyIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7687635e00e538040b74e735a679ab84 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/BatFlyIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7687635e00e538040b74e735a679ab84' -> (Import Result ID: '66dc88efbb62d3b9ad48fa5a7df04b87') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=040852590bd3e285adeeae21a5ddb0ad DependenciesID=b995e10a6564224ef103487e1b75e4ae StaticDependenciesID=91f47e2735f6322dc890f6eb64435e92 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 10
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.7815262Z
+  Time since last request: 0.0003401 seconds.
+  importAddress: GUID: 40da86297401cbf4095301f13c09904c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 40da86297401cbf4095301f13c09904c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 40da86297401cbf4095301f13c09904c' -> (Import Result ID: 'e5f6c9ae54eafd709296b06fb119f6de') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=53ba8539745e502c2744b1c0352a8985 DependenciesID=3c6ce3aaf78a30d2ea7c5143a7bee24e StaticDependenciesID=b49344d4ad9e84bc73ae28bc19efa40c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.8005353Z
+  Time since last request: 0.0005366 seconds.
+  importAddress: GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea7fdeb58ad886247a183f955714e53b' -> (Import Result ID: '1df0a37fbba23266cdc46fe936312e36') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ccb620dbb8da84375eae541418719e9a DependenciesID=e40649e1525b3378e2c5b53a67abfbee StaticDependenciesID=517f9ef6b91f929b29f786408584cd2d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.8202697Z
+  Time since last request: 0.000523 seconds.
+  importAddress: GUID: 0d6a25d18589d0c4c8549e00bcd415b3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 0d6a25d18589d0c4c8549e00bcd415b3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 0d6a25d18589d0c4c8549e00bcd415b3' -> (Import Result ID: 'c6a092c530b7044b967984b166058d27') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=c3d846a64732f5244f363f20434db563 DependenciesID=5eac4cecab0b2dfed1791d8e44ee91f7 StaticDependenciesID=807e68cafbf6be5122182d2ab608cd7d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.8376412Z
+  Time since last request: 0.0004353 seconds.
+  importAddress: GUID: c484a33c0860ce142a2198fd6bea201b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatSleep.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c484a33c0860ce142a2198fd6bea201b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatSleep.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c484a33c0860ce142a2198fd6bea201b' -> (Import Result ID: '1b669777f33b240262957cf1b25cb12c') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e0171b2fd88f106191da35906fca8aa9 DependenciesID=069cf9d1dd1e10676c6ef49035112052 StaticDependenciesID=31467966aced1d1cd25c40eac1e909a6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 5
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.8581778Z
+  Time since last request: 0.0004598 seconds.
+  importAddress: GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b01b38381a64d54498ccaafccfadce7d' -> (Import Result ID: '4d83e07ca319adc5169ec50cf94cdf66') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=078391140df497a45596b4755feb8e4f DependenciesID=f7abafd9709fd09b424ee15d20434239 StaticDependenciesID=a7d9ed98a00cdaf9cc4a650aa4aca8e3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.881866Z
+  Time since last request: 0.0007816 seconds.
+  importAddress: GUID: ae9dc769722a0a548a7cf8b6d2fff854 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ae9dc769722a0a548a7cf8b6d2fff854 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ae9dc769722a0a548a7cf8b6d2fff854' -> (Import Result ID: '82bebe9eac74100ce8fb93d33e7980d0') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=92e5caa2e9541b4ae810d9f0f92bcc65 DependenciesID=3354f361190c78bd48776ae9174d87f3 StaticDependenciesID=afee0d786743e8f21a10662598cba557 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.9012325Z
+  Time since last request: 0.0004078 seconds.
+  importAddress: GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e996459421ff92a48bfb0df17b9cc69f' -> (Import Result ID: '6e3d1356d9e05f97264c8851670c06c3') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f6dd0b7ba02374c84734d7c3346bcab6 DependenciesID=90b41e54d9357c7a6def8f90a4e1e47b StaticDependenciesID=da60b1f0beb2bd5d14b959b97a515e04 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.9183211Z
+  Time since last request: 0.000777 seconds.
+  importAddress: GUID: f061857aa931ae64482607f7dc0ccd7a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f061857aa931ae64482607f7dc0ccd7a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f061857aa931ae64482607f7dc0ccd7a' -> (Import Result ID: 'b3a73f76db6ff75ce61d933b8bc609cf') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=8f67d7d1edd3fa275b2eca0ae1065700 DependenciesID=efba5becfe4ec8045513a42f676cb874 StaticDependenciesID=ac53c413682329588217c8ed14e5121a 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:51.9335594Z
+  Time since last request: 0.0003382 seconds.
+  importAddress: GUID: 1f784f662acce194ebaea1a9eb4ce577 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1f784f662acce194ebaea1a9eb4ce577 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1f784f662acce194ebaea1a9eb4ce577' -> (Import Result ID: 'c93277055431aaa10c99e658d6e47fb0') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7bc6f718b3295713bf56ff863322724d DependenciesID=7a50e5621be0727f0675b7a968dd9b90 StaticDependenciesID=e9fcc7f23e2c98965bae15c897de53be 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.1521744Z
+  Time since last request: 4.2057313 seconds.
+  importAddress: GUID: 6f4a7734496e96947ad2ecf66280b1d4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 6f4a7734496e96947ad2ecf66280b1d4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 6f4a7734496e96947ad2ecf66280b1d4' -> (Import Result ID: '771d5bd45e93f9b169d9428a7db24bc1') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=5188fbb5ea24025090a98d12930ebcb1 DependenciesID=0fd3e4e06ccdd5bed27f70e61be505cd StaticDependenciesID=46363aa5261ea8bad3c6f9de7014059e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.1693274Z
+  Time since last request: 0.0003993 seconds.
+  importAddress: GUID: 2aa31c00afd24e8488869c49ef55898c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 2aa31c00afd24e8488869c49ef55898c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 2aa31c00afd24e8488869c49ef55898c' -> (Import Result ID: 'd5f7bd65462ba8ed57df56eb1283a1af') in 0.010 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4e9dc076da7ed177dab1e4dd800e7742 DependenciesID=8c995910438e255f3cdff5992d5e6cbe StaticDependenciesID=0bd3ee217baa4b4be64bfad2f8bc4fc2 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 14
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.1941239Z
+  Time since last request: 0.0004921 seconds.
+  importAddress: GUID: 34b214fcca37b4c49ab9c35f3055df6b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 34b214fcca37b4c49ab9c35f3055df6b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 34b214fcca37b4c49ab9c35f3055df6b' -> (Import Result ID: 'cbaec7d3f987bff42604a6bbb6dafdfe') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e3243c59e794f6113db483f77af18cc8 DependenciesID=6b31a4341d37a8be40f073163b48704c StaticDependenciesID=7640e9182e76220115c65a0e852a731e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.2137632Z
+  Time since last request: 0.0003905 seconds.
+  importAddress: GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3b3b9c278ea0c04468a13a9a887e291b' -> (Import Result ID: '9a4d5c8527e6ac92806202de73e19a8c') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=dd790c27bf95190b7aad45b7eb23d2b0 DependenciesID=94f491d73f16cd8d0d7bff1abca0497f StaticDependenciesID=9c41effe9ba766496c90855bbfd55a79 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.2355512Z
+  Time since last request: 0.0004882 seconds.
+  importAddress: GUID: 1988e737d1a38b74ca5a6693b0388056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 1988e737d1a38b74ca5a6693b0388056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 1988e737d1a38b74ca5a6693b0388056' -> (Import Result ID: '954bcb53fe3f4a368f67dbb2a104b2fb') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=ca36f5964d69d151c1f9367c1b7501da DependenciesID=22e0eab6eedd378184b5481f1eaa3a8e StaticDependenciesID=cb6dabbbf3dabcbe6d37dec82ac437ee 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.2570458Z
+  Time since last request: 0.0003942 seconds.
+  importAddress: GUID: 29ac2872c99c159499c8629c394bd1f0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 29ac2872c99c159499c8629c394bd1f0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 29ac2872c99c159499c8629c394bd1f0' -> (Import Result ID: 'f0ff5f2418a126016c29ce14399b02d0') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2ff20be2b4bb655296b40e2f7945af29 DependenciesID=129fa55c0f5d4fe82192d2fe25e4f8fe StaticDependenciesID=8d76c445cc6127ee825ac4a00d02d18f 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.2754078Z
+  Time since last request: 0.0002908 seconds.
+  importAddress: GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: db24bba6ee87ff34f8bf767e48606cad' -> (Import Result ID: '3c1cac0b488c1a2f8ca8651548a9442f') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=239dfb436c68da8eec7705f892e103af DependenciesID=33cba8c60e168c11fffe698660cdd1e1 StaticDependenciesID=6528fd63632ab69500e1abf6cc431231 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.29246Z
+  Time since last request: 0.0005747 seconds.
+  importAddress: GUID: f8bcad36fb12e6c4998ce7a8b0c782e0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: f8bcad36fb12e6c4998ce7a8b0c782e0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: f8bcad36fb12e6c4998ce7a8b0c782e0' -> (Import Result ID: '976da06c4e7f7e5284ae9144c8b21257') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=41ca3d3497b8791f17e9122f0b135d09 DependenciesID=87f38912c8b94c967f4936b51289590a StaticDependenciesID=0fa26857288e312e212780bb6fd6d9cb 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.3105908Z
+  Time since last request: 0.0003917 seconds.
+  importAddress: GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 02aec1944dd968b4da06cd2c3207fef9' -> (Import Result ID: '66ea29ee00b83adb8fc2ebf48d6b5b3a') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a6e2bbfe4dc92dd2975f27ee22e4dd7a DependenciesID=7dd535734bbdcd14d64275a740dbdab4 StaticDependenciesID=334d76e9a2ef08f5d26e94ed4f499b04 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:36:56.326054Z
+  Time since last request: 0.0003743 seconds.
+  importAddress: GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7c711962f1edb1d40aee9cc7b6fe1fce' -> (Import Result ID: '74cf48e5dfad0498c4499a3d2775fd34') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b7aca6a4af633dad5e782d3a53df3fa4 DependenciesID=a99f4e47564cf7ccea03ab68e20ad6f6 StaticDependenciesID=c7b402c57e8032e950702131e0c918b3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.5804791Z
+  Time since last request: 23.2321295 seconds.
+  importAddress: GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: c4b687816ea357f4aac49a627d15b3ea' -> (Import Result ID: '9cfc0623cab2046a428a8ecb4a5e3424') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=917925fdaf41489b9e6c68983333df24 DependenciesID=dcfb641e3aa8180a4fa77b905e677c53 StaticDependenciesID=af39d8b60067428b0f6e4d695cdcc87e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.6123651Z
+  Time since last request: 0.0106458 seconds.
+  importAddress: GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: ea7fdeb58ad886247a183f955714e53b' -> (Import Result ID: '73cc969b83e53e9cf107607e3cc0c5b8') in 0.004 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f885b012e4660efdb5b050e2baa064ba DependenciesID=5ab7d7f478e63e3a1bf3aa83014808d6 StaticDependenciesID=517f9ef6b91f929b29f786408584cd2d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.6323579Z
+  Time since last request: 0.0005427 seconds.
+  importAddress: GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: b01b38381a64d54498ccaafccfadce7d' -> (Import Result ID: 'e46615d2862010a967ce7d5a3a5fa61c') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7643e8813cb9c5bb6928af41d9ad808b DependenciesID=76b43a33018dd8c6b8fdf35c4801cf6d StaticDependenciesID=a7d9ed98a00cdaf9cc4a650aa4aca8e3 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.6544428Z
+  Time since last request: 0.0005835 seconds.
+  importAddress: GUID: 7141061f4b5b2804ba54010b4344a3bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatFlyIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7141061f4b5b2804ba54010b4344a3bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatFlyIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7141061f4b5b2804ba54010b4344a3bc' -> (Import Result ID: '12ec11a0fa8f3c241b6e94d58e246e4e') in 0.008 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=2b8cf0269b6ff766f62ac7e21872e8de DependenciesID=9d22acc7b5029be8ae61d13b2b79d937 StaticDependenciesID=63a25137126fc95f80a2d0605c00e07d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.67761Z
+  Time since last request: 0.0004796 seconds.
+  importAddress: GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e996459421ff92a48bfb0df17b9cc69f' -> (Import Result ID: '55c43bc6d361716cfe43922b7c6a2807') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=f1486526420c1d8022f9d190cb997e7f DependenciesID=b5d5dcaa9f36b8b3fbe46a7a70ec443e StaticDependenciesID=da60b1f0beb2bd5d14b959b97a515e04 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.69763Z
+  Time since last request: 0.0003723 seconds.
+  importAddress: GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5ea7a9c6039c0b6459aad7078bfaa852' -> (Import Result ID: '67a8ac9d5eca6defc4f0bb351f171b35') in 0.003 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=738462833b97160027e6b0a53e1477ba DependenciesID=d39688a3ad75c6a5884effb48744c9ac StaticDependenciesID=df539f750d3f7f6426889d2278bc8a0c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.714334Z
+  Time since last request: 0.0004722 seconds.
+  importAddress: GUID: e44b0dba87686ea47ba6d9d5b8b4da96 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: e44b0dba87686ea47ba6d9d5b8b4da96 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: e44b0dba87686ea47ba6d9d5b8b4da96' -> (Import Result ID: '1f62802a576e167191738d61d97784d6') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4a97dfd32ef22892a43b94d166d345fa DependenciesID=07468a1ed5d855e540fbd3150ad597eb StaticDependenciesID=fa65ec8e7a7a4d7a31591fc380749c44 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.4404093Z
+  Time since last request: 8.7045827 seconds.
+  importAddress: GUID: 8cdac4c35fa76ba488d83802e331b74b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8cdac4c35fa76ba488d83802e331b74b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8cdac4c35fa76ba488d83802e331b74b' -> (Import Result ID: 'aa30476c5c25f3573b838a65e4f30a9b') in 0.012 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1147561183d2a152fcebb2576dee0aa7 DependenciesID=4a55980e114e3f9e5f6d28d0046415d5 StaticDependenciesID=86ad191ea90b7542d4c71daffe460677 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.4696893Z
+  Time since last request: 0.0003364 seconds.
+  importAddress: GUID: 3e82177e836100b4f82599eae091bbf3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 3e82177e836100b4f82599eae091bbf3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 3e82177e836100b4f82599eae091bbf3' -> (Import Result ID: 'bf543245b6789ad1402b604a974f4f7a') in 0.006 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=7ed015afd0c1fbdcb8d4a4ec69464b41 DependenciesID=6c709a0112d6ec1dab779856ba2cac91 StaticDependenciesID=e3df3fc34ed8c1910174d9f08618cc51 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 3
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.4911925Z
+  Time since last request: 0.0004838 seconds.
+  importAddress: GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiJump.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiJump.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 5641c884aaf9f9340bc8b2c9d7b2638f' -> (Import Result ID: 'a0d32778fba2ea7f977a8d0bb0d9cedd') in 0.015 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a56f6459358c5bc85b2e36b57f50113e DependenciesID=680a204bad1bbd7d8ab117be1dfba25f StaticDependenciesID=2bafff97cfc08f3b1237cd5ca2ed9c5e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.5262785Z
+  Time since last request: 0.0004536 seconds.
+  importAddress: GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiWalk.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiWalk.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 97e2805bd9c54184b8a4b981c4507f8d' -> (Import Result ID: '3da0730d93a279626ffde659355fd6f2') in 0.007 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=b234dea0501b26d7d1b75ee77ed2ffcb DependenciesID=ca26bf844ffa6853fd98a21a5eb04b18 StaticDependenciesID=2e773b995b224882ae0f934749b87632 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.5525009Z
+  Time since last request: 0.0004066 seconds.
+  importAddress: GUID: 7957cac18927aa94dbffb26323bc7e10 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/yeti.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 7957cac18927aa94dbffb26323bc7e10 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/yeti.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 7957cac18927aa94dbffb26323bc7e10' -> (Import Result ID: 'b425150ec0b850bdd8045fd52b354c0e') in 0.005 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=3c77b7f125dfeae6ae8c3a887dcc6d30 DependenciesID=b34c27dcd7a8edc4054b453d5025a4c5 StaticDependenciesID=71cc306606bffbb61ed3a00ee792d823 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 4
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorkerClient::OnTransportError - code=2 error=End of file
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

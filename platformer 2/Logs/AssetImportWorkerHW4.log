@@ -1,0 +1,275 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw" at "2026-12-17T02:36:51.8327377Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32456 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-17T02:36:51Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 42508, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              e57d4632f4924fee986413704e785b6d
+  Correlation Id:          44b1f56ee2ada5cb358db2d728700e17
+  External correlation Id: 1848613067855000547
+  Machine Id:              Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rainw" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw-notifications" at "2026-12-17T02:36:51.8983132Z"
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW4
+-projectPath
+C:/Users/rainw/Desktop/unity projects/platformer 2
+-logFile
+Logs/AssetImportWorkerHW4.log
+-srvPort
+57740
+-parentPid
+44220
+-analyticsCloudUserId
+2476042017699
+-analyticsCloudProjectId
+83ca183f-05da-4a4c-bc13-d422cab79028
+-analyticsLocalProjectId
+6886a5ee5f25e7443a065771f78682d3
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+90d477c0156a11957152da995168684eeae1215f
+-cbmMachineId
+Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+-licensingIpc
+LicenseClient-rainw
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+15
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/rainw/Desktop/unity projects/platformer 2
+C:/Users/rainw/Desktop/unity projects/platformer 2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [40552]  Target information:
+
+Player connection [40552]  * "[IP] 192.168.1.143 [Port] 0 [Flags] 2 [Guid] 53368099 [EditorId] 53368099 [Version] 1048832 [Id] WindowsEditor(7,wandamaximoff) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [40552] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [40552] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: cfdc57d98483fcb666522cad0442de31
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 3.64 ms, found 5 plugins.
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rainw/Desktop/unity projects/platformer 2/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Laptop GPU (ID=0x2860)
+    Vendor:          NVIDIA
+    VRAM:            7948 MB
+    App VRAM Budget: 7180 MB
+    Driver:          32.0.16.2124
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56496
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.001996 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.501 seconds
+Domain Reload Profiling: 1086ms
+	BeginReloadAssembly (139ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (349ms)
+		LoadAssemblies (135ms)
+		TypeCache.Refresh (234ms)
+			TypeCache.ScanAssembly (218ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (502ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (105ms)
+			ProcessInitializeOnLoadAttributes (106ms)
+			ProcessInitializeOnLoadMethodAttributes (181ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2476042017699-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.005 seconds
+Domain Reload Profiling: 2045ms
+	BeginReloadAssembly (227ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (28ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (65ms)
+	LoadAllAssembliesAndSetupDomain (723ms)
+		LoadAssemblies (380ms)
+		TypeCache.Refresh (197ms)
+			TypeCache.ScanAssembly (181ms)
+		AnalyzeDomain (94ms)
+			BuildScriptInfoCaches (86ms)
+			ResolveRequiredComponents (6ms)
+	FinalizeReload (1006ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (109ms)
+			ProcessInitializeOnLoadAttributes (461ms)
+			ProcessInitializeOnLoadMethodAttributes (218ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (7ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 2.19 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7517 unused Assets / (7.3 MB). Loaded Objects now: 8502.
+Memory consumption went from 374.2 MB to 366.9 MB.
+Total: 8.520200 ms (FindLiveObjects: 0.734200 ms CreateObjectMapping: 0.327400 ms MarkObjects: 5.670300 ms  DeleteObjects: 1.511200 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:09.0226248Z
+  Time since last request: 176512.47868500000914 seconds.
+  importAddress: GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows - Importer: PreviewImporter
+Importing 'GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 934e1b5cf10408f49b5eb1dfe8e9162e' -> (Import Result ID: '23af8f02d88a48eae0875f41efa1d946') in 0.011 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=917bbb988d935567638ce8f9c493de54 DependenciesID=acdabbdccf8bc7394baab98bfba5c062 StaticDependenciesID=e6b34cc64dddf436fa3735e53dfaab42 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:19.580167Z
+  Time since last request: 10.5268962 seconds.
+  importAddress: GUID: a0d6a5c628af6b54988a23802228b702 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/BatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: a0d6a5c628af6b54988a23802228b702 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/BatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: a0d6a5c628af6b54988a23802228b702' -> (Import Result ID: '9d2cb610389cca14fa3aba99ec5716aa') in 0.155 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=750155f45607c628c9a7f876d75c8a2c DependenciesID=a85795b5f7cbb4c2616b7fb93f43ff16 StaticDependenciesID=9a67d6bee11d84babc691826e08be54c 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 18
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.439209Z
+  Time since last request: 8.6881467 seconds.
+  importAddress: GUID: cc9cb18e63c5c9a4cb381e0a76a415ab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: cc9cb18e63c5c9a4cb381e0a76a415ab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: cc9cb18e63c5c9a4cb381e0a76a415ab' -> (Import Result ID: '1375ee3116766072d0d3d3376ff9cf14') in 0.058 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=4092e758e84c98518826d9f6326ead36 DependenciesID=4c8aca0c7d4251477829b21a778cf153 StaticDependenciesID=10a4dbe7040a7fbf8204d6dc3b6d02f5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 66
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.5163144Z
+  Time since last request: 0.0002199 seconds.
+  importAddress: GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: db24bba6ee87ff34f8bf767e48606cad' -> (Import Result ID: '45ff6c5f6144e9bd1bc9e08ff5f581cf') in 0.013 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=6e5823e129f212d8d929b5e846bcef1f DependenciesID=49c75e048ba69e6611b1a73c20928399 StaticDependenciesID=6528fd63632ab69500e1abf6cc431231 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:37:28.5453037Z
+  Time since last request: 0.0004799 seconds.
+  importAddress: GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 02aec1944dd968b4da06cd2c3207fef9' -> (Import Result ID: '9eaaaf7c9f25eb1ca104c50aeb897926') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=fa9b4c7333b220a48003e04e934c4cb3 DependenciesID=3a9e3360bdba721ba55685daa03057e3 StaticDependenciesID=334d76e9a2ef08f5d26e94ed4f499b04 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

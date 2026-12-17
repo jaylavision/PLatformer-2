@@ -1,0 +1,672 @@
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 11508)
+VBCSCompiler prewarm took 8.03 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw" at "2026-12-17T02:17:32.0423011Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32456 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-17T02:17:32Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 42508, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              db3a71b0c7154016a8498850ace4e4f2
+  Correlation Id:          44b1f56ee2ada5cb358db2d728700e17
+  External correlation Id: 7378203656550755345
+  Machine Id:              Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rainw" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw-notifications" at "2026-12-17T02:17:32.0998996Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token 7zlkuCmYtn...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2476042017699-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-projectpath
+C:\Users\rainw\Desktop\unity projects\platformer 2
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-rainw
+-hubSessionId
+53f3bbf5-d544-447b-8fa3-3da9d15af934
+-accessToken
+7zlkuCmYtncmvkViE2YW1U_dsQaJB9OcUyeSDOmC9K0002f
+Successfully changed project path to: C:\Users\rainw\Desktop\unity projects\platformer 2
+C:/Users/rainw/Desktop/unity projects/platformer 2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [37116]  Target information:
+
+Player connection [37116]  * "[IP] 192.168.1.143 [Port] 55504 [Flags] 2 [Guid] 3986293366 [EditorId] 3986293366 [Version] 1048832 [Id] WindowsEditor(7,wandamaximoff) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [37116] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [37116] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-30440" after 0.3 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: cfdc57d98483fcb666522cad0442de31
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/rainw/Desktop/unity projects/platformer 2[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Unity Data Store running and initialised
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rainw/Desktop/unity projects/platformer 2/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4070 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.16.2124
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7948 MB
+[D3D12 Device Filter] Processor Count: 32
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Laptop GPU (ID=0x2860)
+    Vendor:          NVIDIA
+    VRAM:            7948 MB
+    App VRAM Budget: 7180 MB
+    Driver:          32.0.16.2124
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56440
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002064 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.786 seconds
+Domain Reload Profiling: 1363ms
+	BeginReloadAssembly (146ms)
+		CreateAndSetChildDomain (9ms)
+	RebuildCommonClasses (4ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (333ms)
+		LoadAssemblies (134ms)
+		TypeCache.Refresh (228ms)
+			TypeCache.ScanAssembly (214ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (787ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (108ms)
+			ProcessInitializeOnLoadAttributes (124ms)
+			ProcessInitializeOnLoadMethodAttributes (296ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 71 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.animation@147f6a6d9e7f)
+    com.unity.2d.aseprite@6.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.psdimporter@3ef8178676f6)
+    com.unity.2d.spriteshape@16.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.tilemap.extras@598e8b65eaae)
+    com.unity.2d.tooling@4.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.tooling@92c2769ac09c)
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.38 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.learn.iet-framework@6.0.7 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.learn.iet-framework@96330db47073)
+    com.unity.visualscripting@1.9.12 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.2d.common@15.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.sprite@947350d67f82)
+    com.unity.2d.tilemap@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.tilemap@639ca1d99254)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.render-pipelines.universal@8457e85b8184)
+    com.unity.test-framework@1.8.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.test-framework@7a3849e09bd0)
+    com.unity.timeline@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.timeline@281d5f7e7d7d)
+    com.unity.ugui@2.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ugui@23caec89ae27)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.render-pipelines.core@2d66c71e606e)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.shadergraph@ef6135652377)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.editorcoroutines@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.editorcoroutines@8cd72baa102a)
+    com.unity.mathematics@1.4.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.collections@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.test-framework.performance@0a60b857a52e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.04 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/rainw/Desktop/unity projects/platformer 2
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s607ms
+[ 970/1265  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.55 seconds), 1 items updated, 1265 evaluated
+AssetDatabase: script compilation time: 1.138523s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 3.19 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.139 seconds
+Domain Reload Profiling: 2339ms
+	BeginReloadAssembly (358ms)
+		DisableScriptedObjects (29ms)
+		CreateAndSetChildDomain (152ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (14ms)
+	initialDomainReloadingComplete (66ms)
+	LoadAllAssembliesAndSetupDomain (752ms)
+		LoadAssemblies (421ms)
+		TypeCache.Refresh (191ms)
+			TypeCache.ScanAssembly (177ms)
+		AnalyzeDomain (95ms)
+			BuildScriptInfoCaches (85ms)
+			ResolveRequiredComponents (8ms)
+	FinalizeReload (1140ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (107ms)
+			ProcessInitializeOnLoadAttributes (469ms)
+			ProcessInitializeOnLoadMethodAttributes (278ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (30ms)
+Starting new worker id: 0 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=2db753c0140335a45814aa8fc800c2fc): Total: 4.422 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1836 ms
+		Asset DB Callback time: managed=42 ms, native=43 ms
+		Scripting: domain reloads=1, domain reload time=1282 ms, compile time=1141 ms, other=76 ms
+		Project Asset Count: scripts=1802, non-scripts=4084
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 45.094ms
+	ApplyChangesToAssetFolders: 0.790ms
+	Scan: 246.663ms
+	Collect global state as custom dependencies: 22.492ms
+	CategorizeScriptCompilationAssets: 57.898ms
+	ProcessAssetsWithTransientArtifactChanges: 87.689ms
+	CategorizeAssets: 78.089ms
+	CompileScripts: 1140.867ms
+	ImportOutOfDateAssets: 1160.436ms (1151.368ms without children)
+		UnloadImportedAssets: 0.556ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.875ms
+		ImportSchedulerStart: 7.589ms
+	PostProcessAllAssets: 42.104ms
+		MonoPostProcessAllAssets: 42.049ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 16.924ms
+			SyncVS.PostprocessSyncProject 6.059ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.341ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.067ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.479ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 1.001ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.597ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.468ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.298ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.210ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.205ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.183ms
+	UnloadStreamsBegin: 2.017ms
+	PersistCurrentRevisions: 0.208ms
+	GenerateScriptTypeHashes: 1.729ms
+	GenerateScriptTypeSerializationHashes: 3.065ms
+	Untracked: 1513.307ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Scanning for USB devices : 3.955ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-platformer 2
+Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/SampleScene.unity'
+	Deserialize:            8.999 ms
+	Integration:            69.328 ms
+	Integration of assets:  0.047 ms
+	Thread Wait Time:       0.032 ms
+	Total Operation Time:   78.406 ms
+Unloading 7531 unused Assets / (8.1 MB). Loaded Objects now: 8821.
+Memory consumption went from 465.2 MB to 457.1 MB.
+Total: 11.234500 ms (FindLiveObjects: 0.649300 ms CreateObjectMapping: 0.297100 ms MarkObjects: 6.628000 ms  DeleteObjects: 3.367700 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\rainw\Desktop\unity projects\platformer 2\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/rainw/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+[Project] Loading completed in 9.508 seconds
+	Project init time: 				7.605 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.252 seconds
+		Asset Database init time: 		0.351 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			1.414 seconds
+		Unity extensions init time: 	0.035 seconds
+		Asset Database refresh time: 	4.423 seconds
+	Scene opening time: 			1.637 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797473861531,"processId":30440,"projectLoad":9.5075255,"projectInit":7.6046503,"templateInit":0.0,"packageManagerInit":0.2524742,"assetDatabaseInit":0.3510681,"globalIlluminationInit":0.0033451,"assembliesLoad":1.4142439,"unityExtensionsInit":0.0345287,"assetDatabaseRefresh":4.4225721,"sceneOpening":1.6373161}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797473861531,"processId":30440,"editorVersion":"6000.6.0f1 (f7f8ed4d1e24)","branch":"6000.6/respin/6000.6.0f1-fa21a270ab12","buildType":"Release","platform":"Windows"}
+Worker ready: AssetImportWorkerHW0 0
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Reloading assemblies due to reload request.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.10 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.278 seconds
+Domain Reload Profiling: 4141ms
+	BeginReloadAssembly (1512ms)
+		DisableScriptedObjects (132ms)
+		CreateAndSetChildDomain (245ms)
+	RebuildCommonClasses (10ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (71ms)
+	LoadAllAssembliesAndSetupDomain (254ms)
+		LoadAssemblies (156ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (30ms)
+			ResolveRequiredComponents (27ms)
+	FinalizeReload (2279ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (216ms)
+			ProcessInitializeOnLoadAttributes (554ms)
+			ProcessInitializeOnLoadMethodAttributes (134ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (878ms)
+No restricted APIs configured; Validation skipped.
+Checking 18 assemblies for restricted APIs found 0 usage(s) in 4 ms
+Refreshing native plugins compatible for Editor in 2.12 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=e885227839e533b42b885685a3796ca9): Total: 5.714 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2618 ms
+		Asset DB Callback time: managed=845 ms, native=318 ms
+		Scripting: domain reloads=1, domain reload time=1929 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1802, non-scripts=4084
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 1.913ms
+	ApplyChangesToAssetFolders: 0.228ms
+	Collect global state as custom dependencies: 4.848ms
+	ProcessAssetsWithTransientArtifactChanges: 185.696ms
+	CategorizeAssets: 69.128ms
+	CompileScripts: 1.881ms
+	ImportOutOfDateAssets: 2292.661ms (2287.841ms without children)
+		CollectScriptTypesHashes: 3.453ms
+		ReloadNativeAssets: 0.998ms
+		UnloadImportedAssets: 2.741ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.791ms
+		ImportSchedulerStart: 0.269ms
+	PostProcessAllAssets: 1156.876ms
+		AssemblyValidation.PostprocessAllAssets 20.737ms
+		PostProcessCallbackCreateDeferredMaterials 16.275ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 14.924ms
+		ShaderAssetModifiedCallback 9.349ms
+		RaytracingShaderImportPostprocess 9.055ms
+		ComputeShaderImportPostprocess 8.251ms
+		SpeedTreeImporter.PostprocessAllAssets 6.825ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 3.109ms
+		BlockShaderImporter.PostprocessAllAssets 3.078ms
+		XRBuildSystem.XRAssetImported 0.684ms
+		MonoPostProcessAllAssets: 843.653ms
+			SyncVS.PostprocessSyncProject 281.316ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 180.527ms
+			AssetPostprocessor.OnPostprocessAllAssets 69.309ms
+			PostProcessor.OnPostprocessAllAssets 46.704ms
+			AssetChangedListener.OnPostprocessAllAssets 35.595ms
+			MaterialPostprocessor.OnPostprocessAllAssets 32.100ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 31.668ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 31.592ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 19.603ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 17.680ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 17.362ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.828ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 5.171ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 5.145ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.685ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.624ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.021ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.863ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.768ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.567ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.553ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.535ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.443ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.425ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.356ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.322ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.303ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.262ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.248ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.217ms
+			AssetEvents.OnPostprocessAllAssets 0.197ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.157ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.152ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.151ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.140ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.133ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.111ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.107ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.085ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.081ms
+			AssetProcessor.OnPostprocessAllAssets 0.077ms
+	PostAssetChangesProfiler: 7.126ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.244ms
+	UnloadStreamsBegin: 1.772ms
+	PersistCurrentRevisions: 0.208ms
+	GenerateScriptTypeHashes: 4.412ms
+	GenerateScriptTypeSerializationHashes: 6.899ms
+	Untracked: 1961.532ms
+
+Created GICache directory at C:/Users/rainw/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.025s, timestamps: [11.047 - 11.072]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "7zlkuCmY"... (expires: 2026-12-17T03:45:25Z)
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '83ca183f-05da-4a4c-bc13-d422cab79028'.
+[Licensing::Client] Successfully resolved entitlement details
+Request Asset Garbage Collect because used heap size increased from 456.8 MB to 0.71 GB, exceeding the threshold of 256.0 MB.
+Unloading 48 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6907 unused Assets / (19.6 MB). Loaded Objects now: 10461.
+Memory consumption went from 0.70 GB to 0.68 GB.
+Total: 19.431200 ms (FindLiveObjects: 1.387600 ms CreateObjectMapping: 0.413900 ms MarkObjects: 12.113200 ms  DeleteObjects: 5.236200 ms)
+
+Starting new worker id: 1 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 474ce57d7c1704418af05d72d996ae5e - Path: Assets/Welcome/2d-template.png - Importer: PreviewImporter -> (ImportResultId: 'b3c3aa4b8773eed676de3ea3b06dcf6b') in 0.1109293 seconds
+[Worker0] Imported GUID: b3f6a21cd2a544cf8acfee7cf2793670 - Path: Assets/Welcome/TutorialProjectSettings.asset - Importer: PreviewImporter -> (ImportResultId: 'cd470a18de22299607a6a7eca8a2b19c') in 0.0373043 seconds
+[Worker0] Imported GUID: c4e190310040447a0bce900c4ca7e605 - Path: Assets/Welcome/Unity.2D.Welcome.asmdef - Importer: PreviewImporter -> (ImportResultId: 'e27fc0489b6f726211414876c8f457b5') in 0.0157688 seconds
+[Worker0] Imported GUID: 3becb391d378c4f35bea7e2cfd89f1d5 - Path: Assets/Welcome/Welcome2DScript.asset - Importer: PreviewImporter -> (ImportResultId: '77480001b6c4ebcc81f1fa8e3a4d9fb9') in 0.0171779 seconds
+[Worker0] Imported GUID: 49ba57cdb4db34d1098e3104407d91ad - Path: Assets/Welcome/NewWelcomePage.asset - Importer: PreviewImporter -> (ImportResultId: 'ce292ef0b5519c823457f6a5bedb4a4c') in 0.0181273 seconds
+Worker ready: AssetImportWorkerHW1 1
+TrimDiskCacheJob: Current cache size 0mb
+[Worker0] Imported GUID: 57b514518eb8d9147ace9abef4f7b98c - Path: Assets/Platformer Assets/Platformer Assets/LICENSE & CREDITS.txt - Importer: PreviewImporter -> (ImportResultId: 'e8602627cfaa8ebe02a5673c5a492a3e') in 0.0146233 seconds
+[Licensing::Client] Successfully resolved entitlement details
+Asset Pipeline Refresh (id=fb93468256dd1754a84d79f2ed8a068f): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.01 ms, found 5 plugins.
+Asset Pipeline Refresh (id=d62a3f21a0db2504781fc047df6e6baf): Total: 0.213 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=7a5584afd958b4e43a070953360c37c6): Total: 0.011 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Starting new worker id: 2 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0621b10df8eb4723161406487ccbab47') in 0.0732342 seconds
+[Worker0] Imported GUID: 3c27f952ed62b82488777221faf3cbd2 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Bat/Bat 1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'dbb674190dd8de7d385a89fef858e4a3') in 0.0232305 seconds
+[Worker1] Imported GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2932dcbe6004fb7a98e9d77d80255358') in 0.1004066 seconds
+[Worker0] Imported GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7b691f3b4447a8ea87313829159109f1') in 0.0188443 seconds
+[Worker1] Imported GUID: 9fb10a2f791c8b94483758a6c0363d67 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Bat/bat 2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4c5f028fcc855113ac07d74fb867fb88') in 0.0174858 seconds
+Worker ready: AssetImportWorkerHW2 2
+Refreshing native plugins compatible for Editor in 3.28 ms, found 5 plugins.
+Asset Pipeline Refresh (id=9e3ead52985acd5469334ab1695398d0): Total: 0.226 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=f4da1d093467f0440b24dc232b470b6e): Total: 0.013 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: 3eeab62edfdbfbc45b6a856273540647 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Patreon_Minifantasy.url - Importer: PreviewImporter -> (ImportResultId: '7ab0a987457b72c0bdd8ddbadaa7228d') in 0.038864 seconds
+Refreshing native plugins compatible for Editor in 2.44 ms, found 5 plugins.
+Asset Pipeline Refresh (id=b51df182128d195498c519999e234583): Total: 0.077 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=15777d3276f8b3d45b14f40051dd7df2): Total: 0.012 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: 750e3494bc31eda49a8f6f9f1e24f590 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/FreeLicense.txt - Importer: PreviewImporter -> (ImportResultId: 'd6d72e1313192b598594562f51765f9b') in 0.0166386 seconds
+Refreshing native plugins compatible for Editor in 2.56 ms, found 5 plugins.
+Asset Pipeline Refresh (id=40abff392a64e764eb6636bbf197a02a): Total: 0.237 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=876725ec8d25da142a2c5e13a79076fc): Total: 0.014 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.17 ms, found 5 plugins.
+Asset Pipeline Refresh (id=a3a6677e2817d454789f5a896f25abae): Total: 0.258 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4331ba19df77dbf4ea7e1e430ac142dc): Total: 0.028 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.38 ms, found 5 plugins.
+Asset Pipeline Refresh (id=466ec6fda93c35f4d8dc336f5cde85cd): Total: 0.228 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=51cb13e24ca2f1e49b6699b106bd6f46): Total: 0.017 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Licensing::Client] Successfully resolved entitlement details
+Refreshing native plugins compatible for Editor in 2.56 ms, found 5 plugins.
+Asset Pipeline Refresh (id=14e7ba17085e6f04784ce9c58fab4851): Total: 0.246 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=b1c997d3d4025e248b26d3642a0e0c6d): Total: 0.015 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: a4d25c42024cefb49835bcbe85112e32 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Warg - Importer: PreviewImporter -> (ImportResultId: '171a4977247bff9043540d1749d1bd5b') in 0.014515 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Asset Pipeline Refresh (id=60af72f6c6909cb42a74b51d8abd0ded): Total: 0.217 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=c94249546527b984b940151c722f3f6a): Total: 0.012 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.93 ms, found 5 plugins.
+Asset Pipeline Refresh (id=2910d0148cc4a9b48b4aba1806945b4e): Total: 0.216 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=5c383d2edc2389a4ab0a16017855018b): Total: 0.014 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: 1e03797f6b8c8634691b0b91ecb41394 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Centaur - Importer: PreviewImporter -> (ImportResultId: 'd2c5a0ead9a4f06207bc850979317db6') in 0.0132098 seconds
+Refreshing native plugins compatible for Editor in 2.17 ms, found 5 plugins.
+Asset Pipeline Refresh (id=e57648d0486276e42aa50e3d68199a46): Total: 0.231 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=92aa1cf8a730c7246ab3446539a799c1): Total: 0.017 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: c1b84b5b7c319f142b6ac8294422d52d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Evil_Snowman/EvilSnowmanActivation.png - Importer: PreviewImporter -> (ImportResultId: '6e6145142a04b9557c668811404a8a49') in 0.1408071 seconds
+[Worker2] Imported GUID: 9c3f82d420c7c774a86dbcb7773c7f04 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Evil_Snowman/SnowBall.png - Importer: PreviewImporter -> (ImportResultId: 'aef4bdc2caf9c43af830e9f49f29802e') in 0.0599314 seconds
+[Worker1] Imported GUID: 99e4a5129ad67c64fb4344f8eb823061 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Evil_Snowman/EvilSnowmanAttack.png - Importer: PreviewImporter -> (ImportResultId: 'c740d63ed0b9d34523e8c6451be3e1ed') in 0.2944171 seconds
+Refreshing native plugins compatible for Editor in 2.33 ms, found 5 plugins.
+Asset Pipeline Refresh (id=d2631049ce3fb7c4cbb76ac89887fa38): Total: 0.074 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=343a0694063f14248add172645bdfb2a): Total: 0.014 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: 4c41ca8084f9f0440b11b29034cb2270 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Cyclop - Importer: PreviewImporter -> (ImportResultId: '6ca816b537b357c2cdb5ebb5df3b8a46') in 0.0141713 seconds
+Refreshing native plugins compatible for Editor in 2.95 ms, found 5 plugins.
+Asset Pipeline Refresh (id=598b40f9cd4d02d49a762ad985287059): Total: 0.224 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=82e45b12d838082499714e5374b0a5ed): Total: 0.014 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.32 ms, found 5 plugins.
+Asset Pipeline Refresh (id=049b9a4939414e5469df12c647c586cf): Total: 0.212 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=ded5076131a38e548b034a7ccc29fbad): Total: 0.016 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: bdca53f42b91f9b4283a0dc6338f2731 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Minotaur - Importer: PreviewImporter -> (ImportResultId: '55303bca477a27e0e8f25e79ba300a58') in 0.0134495 seconds
+Refreshing native plugins compatible for Editor in 3.18 ms, found 5 plugins.
+Asset Pipeline Refresh (id=620a766a5e1ad924788eba9300edf4a1): Total: 0.222 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=76c0f7ceb9ef16441bee614255cac0b8): Total: 0.014 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: f25e186ded9dcad468947e4e4d275d60 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Trasgo - Importer: PreviewImporter -> (ImportResultId: 'e3aeac888057279b3a34d2d5a6b18bd3') in 0.0129711 seconds
+Refreshing native plugins compatible for Editor in 2.70 ms, found 5 plugins.
+Asset Pipeline Refresh (id=ee8feb4cde08c174c94b23ff44927508): Total: 0.212 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=76493a9c4372d704ab51533d3fe66ed6): Total: 0.014 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: d4b492ed1911218489890d2b3900583e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Troll - Importer: PreviewImporter -> (ImportResultId: '769871989717e85a185fd4946de6b6c8') in 0.016146 seconds
+Refreshing native plugins compatible for Editor in 2.99 ms, found 5 plugins.
+Asset Pipeline Refresh (id=329167a03f9b5e240bcf82cfb214bd07): Total: 0.202 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=0c30f94cd667e4447a937fc9c01d1064): Total: 0.014 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker1] Imported GUID: fa4515fa1b86c704190d2e88297a0a8b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiDie.gif - Importer: PreviewImporter -> (ImportResultId: 'dfd2db603c8cf78ff9a7c8be33357506') in 0.0432605 seconds
+[Worker2] Imported GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: PreviewImporter -> (ImportResultId: '98ce8422bee7cbd792c26e5c6e490707') in 0.0786524 seconds
+[Worker1] Imported GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiJump.gif - Importer: PreviewImporter -> (ImportResultId: 'b95e3c0116f70141f9a825bc4f287c21') in 0.0759966 seconds
+[Worker2] Imported GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiWalk.gif - Importer: PreviewImporter -> (ImportResultId: 'ae4093b50cbcb283a4881f02217bf0d5') in 0.0635645 seconds
+[Worker1] Imported GUID: 12fb84a1e104d804aa3869ad6ebb3056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiDmg.gif - Importer: PreviewImporter -> (ImportResultId: '5a8c464a8059eb078777cde6c7afa16e') in 0.0621912 seconds
+[Worker2] Imported GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: PreviewImporter -> (ImportResultId: '033f4350f390dea836496b9e96e132e6') in 0.0445484 seconds
+[Worker2] Imported GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs - Importer: PreviewImporter -> (ImportResultId: '7d51b8c6658a9f7c43fdbb7797b1f720') in 0.0148362 seconds
+Refreshing native plugins compatible for Editor in 2.28 ms, found 5 plugins.
+Asset Pipeline Refresh (id=811a3374ab57f90439a99d4dfd71b095): Total: 0.080 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=8056ba1029f33174dad20dc403ee68e9): Total: 0.013 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker2] Imported GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Bat - Importer: PreviewImporter -> (ImportResultId: '171d47e81bb6886d3a8bdf33e1ba1aaa') in 0.0129214 seconds
+Refreshing native plugins compatible for Editor in 2.59 ms, found 5 plugins.
+Asset Pipeline Refresh (id=70046151e8b2b5c4082eac5bac9ab93b): Total: 0.077 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=2c73701701756e9419569cb860bcae6d): Total: 0.012 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.10 ms, found 5 plugins.
+Asset Pipeline Refresh (id=ba9939b12ee986f4aa2131f9cd588299): Total: 0.077 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=7bb77a643c9b704429b971933956947b): Total: 0.013 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Refreshing native plugins compatible for Editor in 2.17 ms, found 5 plugins.
+Asset Pipeline Refresh (id=68f5a2638f174754fa1971a0ae4a9d17): Total: 0.033 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=4b5ae0465ff573f47bedf028c60a8112): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker2] Imported GUID: cbb2c58b71063e44db8291ea97974440 - Path: Assets/Platformer Assets/Platformer Assets/music - Importer: PreviewImporter -> (ImportResultId: '62936d654c41ca0cc3f5546258dd6e47') in 0.0127099 seconds
+Asset Pipeline Refresh (id=aee4090abb7d16d43aa084a4545a5088): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+GUILayout: Mismatched LayoutGroup.Ignore
+SpriteAtlasPacking completed in 0.008740 sec
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.270 ms
+	Integration:            371.209 ms
+	Integration of assets:  0.195 ms
+	Thread Wait Time:       0.031 ms
+	Total Operation Time:   373.706 ms
+Unloading 15 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            1.359 ms
+	Integration:            21.892 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.009 ms
+	Total Operation Time:   23.261 ms
+Unloading 71 unused Assets / (1.9 MB). Loaded Objects now: 10541.
+Memory consumption went from 0.73 GB to 0.73 GB.
+Total: 23.813900 ms (FindLiveObjects: 0.822600 ms CreateObjectMapping: 0.195000 ms MarkObjects: 22.303400 ms  DeleteObjects: 0.115800 ms)
+
+[Licensing::Client] Successfully resolved entitlement details
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Refreshing native plugins compatible for Editor in 2.31 ms, found 5 plugins.
+Asset Pipeline Refresh (id=1b074e33ba2c0db4c9a49496ed354f7e): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: '2cf99a6bea6f2e72b010cf5b371bcd22') in 0.001 seconds [static dependencies only]. Details - ImportResultOutputID=024c942fddc2cb857ccb9edff708c760 DependenciesID=0e7ecfcbdd21feef40032a3bcf4588a3 StaticDependenciesID=33a230f345d0183abd8b68b9a24d7035 
+Refreshing native plugins compatible for Editor in 2.19 ms, found 5 plugins.
+Asset Pipeline Refresh (id=85493b6ded4224348b59b2dde787721a): Total: 0.068 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker2] Imported GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b7b86215be9b8b6b76b410d0880743db') in 0.0728288 seconds
+MonoPathRemapper: Attempts to remap: 123369; Successful remaps: 48866
+Serialized file version minimum: 22, current 23
+[LAYOUT] About to save layout C:\Users\rainw\Desktop\unity projects\platformer 2\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/rainw/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+Input System module state changed to: ShutdownInProgress.
+Input Polling Thread exited.
+Input System module state changed to: Shutdown.
+[Physics::Module] Cleanup current backend.
+[Physics::Module] Id: 0xf2b8ea05
+[Licensing::IpcConnector] LicenseClient-rainw-notifications channel disconnected successfully.
+[Licensing::IpcConnector] LicenseClient-rainw channel disconnected successfully.
+Lingering sessions upon destruction of worker manager
+Unity Data Store service was successfully shut down
+UDS shutting down local client system
+Shut down UDS service system complete
+AcceleratorClientConnectionCallback - disconnected - :0
+Cleanup mono
+CodeReloadManager destroyed
+abort_threads: Failed aborting id: 00000000000071A4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000006660, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 00000000000071A4, mono_thread_manage will ignore it
+
+abort_threads: Failed aborting id: 0000000000006660, mono_thread_manage will ignore it
+
+debugger-agent: Unable to listen on 5492
+Checking for leaked weakptr:
+  Found no leaked weakptrs.
+[Package Manager] Server process was shutdown
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1797474305065,"processId":30440,"allocatedMemory":21325483,"memoryLabels":[{"Default":267765},{"Permanent":15516},{"NewDelete":75185},{"Thread":4206368},{"Manager":839784},{"VertexData":8},{"Geometry":816},{"Shader":871213},{"Material":24},{"TextureCache":15504},{"GfxDevice":64096},{"GfxThread":2304},{"Animation":9880},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":170888},{"Input":45280},{"JobScheduler":256},{"TextLib":42670},{"Mono":48},{"MonoCode":320},{"ScriptingNativeRuntime":1538064},{"BaseObject":58256},{"Resource":1208},{"Renderer":2376},{"Transform":4685},{"File":164898},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":341982},{"StaticString":3808},{"Utility":2677205},{"Curl":48},{"PoolAlloc":2408},{"AI":80},{"TypeTree":14869},{"ScriptManager":18960},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"CloudService":7296},{"WebRequest":14616},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":10560},{"Camera":729},{"Secure":617},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"Gui":268359},{"EditorUtility":168095},{"VersionControl":8},{"Undo":931},{"AssetDatabase":8904517},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36965},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"TLS":3491},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}

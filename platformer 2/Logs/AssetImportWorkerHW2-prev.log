@@ -1,0 +1,394 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw" at "2026-12-17T02:18:53.2138379Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32456 MB
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-17T02:18:53Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 42508, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              ea584d4fd44d40fe84ff37959699a7d2
+  Correlation Id:          44b1f56ee2ada5cb358db2d728700e17
+  External correlation Id: 3088363851927344097
+  Machine Id:              Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rainw" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw-notifications" at "2026-12-17T02:18:53.2725542Z"
+[Licensing::Module] Licensing Background thread has ended after 0.06s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-adb2
+-batchMode
+-noUpm
+-name
+AssetImportWorkerHW2
+-projectPath
+C:/Users/rainw/Desktop/unity projects/platformer 2
+-logFile
+Logs/AssetImportWorkerHW2.log
+-srvPort
+59157
+-parentPid
+30440
+-analyticsCloudUserId
+2476042017699
+-analyticsCloudProjectId
+83ca183f-05da-4a4c-bc13-d422cab79028
+-analyticsLocalProjectId
+6886a5ee5f25e7443a065771f78682d3
+-editorAnalyticsEnabled
+1
+-cbmEditorLicense
+90d477c0156a11957152da995168684eeae1215f
+-cbmMachineId
+Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+-licensingIpc
+LicenseClient-rainw
+-noDiagnosticSwitchPersistentStore
+-job-worker-count
+15
+-background-job-worker-count
+8
+-asset-garbage-collectors
+1
+-force-d3d12
+-name
+AssetImport
+Successfully changed project path to: C:/Users/rainw/Desktop/unity projects/platformer 2
+C:/Users/rainw/Desktop/unity projects/platformer 2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [14808]  Target information:
+
+Player connection [14808]  * "[IP] 192.168.1.143 [Port] 0 [Flags] 2 [Guid] 1836448128 [EditorId] 1836448128 [Version] 1048832 [Id] WindowsEditor(7,wandamaximoff) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [14808] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [14808] Host joined alternative multi-casting on [225.0.0.222:34997]...
+JobSystem: Creating JobQueue using job-worker-count value 15
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: cfdc57d98483fcb666522cad0442de31
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: true
+  - Service working directory: Library/DataStore/
+[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Refreshing native plugins compatible for Editor in 9.16 ms, found 5 plugins.
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rainw/Desktop/unity projects/platformer 2/Assets
+Forcing GfxDevice: Direct3D 12
+GfxDevice: creating device client; kGfxThreadingModeNonThreaded
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Laptop GPU (ID=0x2860)
+    Vendor:          NVIDIA
+    VRAM:            7948 MB
+    App VRAM Budget: 7180 MB
+    Driver:          32.0.16.2124
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56728
+CodeReloadManager initialized
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002221 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.457 seconds
+Domain Reload Profiling: 1029ms
+	BeginReloadAssembly (143ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (77ms)
+	LoadAllAssembliesAndSetupDomain (329ms)
+		LoadAssemblies (139ms)
+		TypeCache.Refresh (223ms)
+			TypeCache.ScanAssembly (207ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (458ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (98ms)
+			ProcessInitializeOnLoadAttributes (91ms)
+			ProcessInitializeOnLoadMethodAttributes (171ms)
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2476042017699-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+========================================================================
+Worker process is ready to serve import requests
+Import Worker Mode flag is 0x00
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.06 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+[Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
+[Package Manager] Unable to send message (not connected to server process).
+[Package Manager] Cannot connect to Unity Package Manager local server
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.944 seconds
+Domain Reload Profiling: 1955ms
+	BeginReloadAssembly (225ms)
+		DisableScriptedObjects (8ms)
+		CreateAndSetChildDomain (27ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (15ms)
+	initialDomainReloadingComplete (72ms)
+	LoadAllAssembliesAndSetupDomain (690ms)
+		LoadAssemblies (395ms)
+		TypeCache.Refresh (179ms)
+			TypeCache.ScanAssembly (164ms)
+		AnalyzeDomain (86ms)
+			BuildScriptInfoCaches (80ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (945ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (103ms)
+			ProcessInitializeOnLoadAttributes (427ms)
+			ProcessInitializeOnLoadMethodAttributes (216ms)
+			AfterProcessingInitializeOnLoad (8ms)
+		AwakeInstancesAfterBackupRestoration (8ms)
+AcceleratorClientConnectionCallback - disconnected - :0
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.02 seconds
+Refreshing native plugins compatible for Editor in 2.13 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 7517 unused Assets / (7.4 MB). Loaded Objects now: 8502.
+Memory consumption went from 374.9 MB to 367.5 MB.
+Total: 8.469600 ms (FindLiveObjects: 0.663100 ms CreateObjectMapping: 0.358100 ms MarkObjects: 5.402500 ms  DeleteObjects: 1.710700 ms)
+
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:19:07.484613Z
+  Time since last request: 175430.95850489998702 seconds.
+  importAddress: GUID: 3eeab62edfdbfbc45b6a856273540647 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Patreon_Minifantasy.url - Importer: PreviewImporter
+Importing 'GUID: 3eeab62edfdbfbc45b6a856273540647 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Patreon_Minifantasy.url - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3eeab62edfdbfbc45b6a856273540647' -> (Import Result ID: '7ab0a987457b72c0bdd8ddbadaa7228d') in 0.021 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d934a083fc6e0a465d92ca4140001c37 DependenciesID=c1bacd2afc0bb6afdd9d38a309668f0f StaticDependenciesID=0ce6c4da02cf3165f59d56e0f7ca4773 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:19:11.1761689Z
+  Time since last request: 3.6522549 seconds.
+  importAddress: GUID: 750e3494bc31eda49a8f6f9f1e24f590 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/FreeLicense.txt - Importer: PreviewImporter
+Importing 'GUID: 750e3494bc31eda49a8f6f9f1e24f590 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/FreeLicense.txt - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 750e3494bc31eda49a8f6f9f1e24f590' -> (Import Result ID: 'd6d72e1313192b598594562f51765f9b') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d0c3f5dc8ffad8c49723b303546c8dfb DependenciesID=e0ec00a04d6b2e63c15862defd36097e StaticDependenciesID=2db04ec4a9bef2b6bc8f46677b98b370 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:19:47.4969398Z
+  Time since last request: 36.3032734 seconds.
+  importAddress: GUID: a4d25c42024cefb49835bcbe85112e32 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Warg - Importer: PreviewImporter
+Importing 'GUID: a4d25c42024cefb49835bcbe85112e32 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Warg - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: a4d25c42024cefb49835bcbe85112e32' -> (Import Result ID: '171a4977247bff9043540d1749d1bd5b') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=e73cfedc17c2c3b7a607e2feb99d0a1a DependenciesID=d16a71fc5eea37ee3a4c50f966235d54 StaticDependenciesID=c8a850c10ec4e5741d25d88a388a64fe 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:19:57.3963064Z
+  Time since last request: 9.8845319 seconds.
+  importAddress: GUID: 1e03797f6b8c8634691b0b91ecb41394 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Centaur - Importer: PreviewImporter
+Importing 'GUID: 1e03797f6b8c8634691b0b91ecb41394 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Centaur - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 1e03797f6b8c8634691b0b91ecb41394' -> (Import Result ID: 'd2c5a0ead9a4f06207bc850979317db6') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=d2c7f6cd5396017b16e2c4651bbff42c DependenciesID=802de5b8afd0cc3efcb144da95dfc803 StaticDependenciesID=0defa370b5e7ffc861eb9f2532e9074d 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:04.9651316Z
+  Time since last request: 7.5553716 seconds.
+  importAddress: GUID: c1b84b5b7c319f142b6ac8294422d52d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Evil_Snowman/EvilSnowmanActivation.png - Importer: PreviewImporter
+Importing 'GUID: c1b84b5b7c319f142b6ac8294422d52d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Evil_Snowman/EvilSnowmanActivation.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: c1b84b5b7c319f142b6ac8294422d52d' -> (Import Result ID: '6e6145142a04b9557c668811404a8a49') in 0.127 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=1ce8540b50b923b38ac4595c62bdc047 DependenciesID=f246c95db6f944bae8af70f676f309f3 StaticDependenciesID=b9a8254850607e1a3b9aae6c1e733989 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 7
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:05.1073718Z
+  Time since last request: 0.0000209 seconds.
+  importAddress: GUID: 9c3f82d420c7c774a86dbcb7773c7f04 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Evil_Snowman/SnowBall.png - Importer: PreviewImporter
+Importing 'GUID: 9c3f82d420c7c774a86dbcb7773c7f04 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Evil_Snowman/SnowBall.png - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 9c3f82d420c7c774a86dbcb7773c7f04' -> (Import Result ID: 'aef4bdc2caf9c43af830e9f49f29802e') in 0.049 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a64feeda9ef4ac32a2054c11cefc180b DependenciesID=1e76c29dddbe4be4b58c9ce3a1a8e08c StaticDependenciesID=df66d9da6fe1764481d23a988038ac29 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:19.5216997Z
+  Time since last request: 14.3536213 seconds.
+  importAddress: GUID: 4c41ca8084f9f0440b11b29034cb2270 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Cyclop - Importer: PreviewImporter
+Importing 'GUID: 4c41ca8084f9f0440b11b29034cb2270 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Cyclop - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 4c41ca8084f9f0440b11b29034cb2270' -> (Import Result ID: '6ca816b537b357c2cdb5ebb5df3b8a46') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=deaa5e868e8f72a536b24a033f1b49f8 DependenciesID=aedb32f6137ee0715600eaf712ca9352 StaticDependenciesID=d840ee5800fddb18bfe3577d494f6431 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:29.3990473Z
+  Time since last request: 9.8628887 seconds.
+  importAddress: GUID: bdca53f42b91f9b4283a0dc6338f2731 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Minotaur - Importer: PreviewImporter
+Importing 'GUID: bdca53f42b91f9b4283a0dc6338f2731 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Minotaur - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: bdca53f42b91f9b4283a0dc6338f2731' -> (Import Result ID: '55303bca477a27e0e8f25e79ba300a58') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=434ca8f3d81e422ba13910b6d14e35db DependenciesID=7796d7ad73d94ece42c5590a34ffab2f StaticDependenciesID=36469b67464ee67927968060ae1758ec 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:33.7036Z
+  Time since last request: 4.2909295 seconds.
+  importAddress: GUID: f25e186ded9dcad468947e4e4d275d60 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Trasgo - Importer: PreviewImporter
+Importing 'GUID: f25e186ded9dcad468947e4e4d275d60 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Trasgo - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: f25e186ded9dcad468947e4e4d275d60' -> (Import Result ID: 'e3aeac888057279b3a34d2d5a6b18bd3') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=644d476bd35422e20a0dc1a3acdeaa4a DependenciesID=e8c7c45902bdbf08aa2bedde73153bf9 StaticDependenciesID=a493b3eae784d0b594f5241f71a13a0b 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:37.6256438Z
+  Time since last request: 3.9088151 seconds.
+  importAddress: GUID: d4b492ed1911218489890d2b3900583e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Troll - Importer: PreviewImporter
+Importing 'GUID: d4b492ed1911218489890d2b3900583e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Troll - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: d4b492ed1911218489890d2b3900583e' -> (Import Result ID: '769871989717e85a185fd4946de6b6c8') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=35edf390f42e56bb81b25f9e49e01219 DependenciesID=38ff54ac96edb41cd64ab3e3713a701f StaticDependenciesID=4c3b294a934a4ff2039171490666991e 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:43.2531259Z
+  Time since last request: 5.611065 seconds.
+  importAddress: GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: PreviewImporter
+Importing 'GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 3b3b9c278ea0c04468a13a9a887e291b' -> (Import Result ID: '98ce8422bee7cbd792c26e5c6e490707') in 0.065 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a407246d77c0985465cb40e8deebca21 DependenciesID=b240d0336d3c21e68add57cfcbad7b5e StaticDependenciesID=58cce59f4424bee6ee8b2fb61f1ceec6 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:43.332418Z
+  Time since last request: 0.0005015 seconds.
+  importAddress: GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiWalk.gif - Importer: PreviewImporter
+Importing 'GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiWalk.gif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 97e2805bd9c54184b8a4b981c4507f8d' -> (Import Result ID: 'ae4093b50cbcb283a4881f02217bf0d5') in 0.052 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=965d64e15bb77540e6012fbe50fc9dc4 DependenciesID=d5a63a558b16681c8fd68c6939a957de StaticDependenciesID=4366e22975954df5a21a4ac5c2902ee9 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:43.3967154Z
+  Time since last request: 0.000618 seconds.
+  importAddress: GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: PreviewImporter
+Importing 'GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 7c711962f1edb1d40aee9cc7b6fe1fce' -> (Import Result ID: '033f4350f390dea836496b9e96e132e6') in 0.030 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=48c28551eb9df67f73fe5ddc29b8c99d DependenciesID=2c91e976a66abacc7aabcdcd01c37959 StaticDependenciesID=b156937aeefd2e55cbbff9b2c40407d5 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 6
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:20:47.5002725Z
+  Time since last request: 4.0587839 seconds.
+  importAddress: GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs - Importer: PreviewImporter
+Importing 'GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Monsters/Yeti/_GIFs - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: edd176722014b0c40971f5deabbfd2bc' -> (Import Result ID: '7d51b8c6658a9f7c43fdbb7797b1f720') in 0.002 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=87b6f9aae92bd2eaabec3c1d8dff9420 DependenciesID=c37e70a2bf57f26fc2a2a85794831bdb StaticDependenciesID=3d6d5007821e0ca5fa88fdc4c85c4738 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:22:33.2006893Z
+  Time since last request: 105.68328750000001 seconds.
+  importAddress: GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Bat - Importer: PreviewImporter
+Importing 'GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_v3.3_Free_Version/Minifantasy_Creatures_Assets/Beasts/Bat - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: 5ea7a9c6039c0b6459aad7078bfaa852' -> (Import Result ID: '171d47e81bb6886d3a8bdf33e1ba1aaa') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=976fb68e48a191bf269fe2dad444b993 DependenciesID=df06cdf49cd1905fdb55a033663ccc9e StaticDependenciesID=3585b52332ac40e530aa586f23a01210 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:24:00.7397109Z
+  Time since last request: 87.5241951 seconds.
+  importAddress: GUID: cbb2c58b71063e44db8291ea97974440 - Path: Assets/Platformer Assets/Platformer Assets/music - Importer: PreviewImporter
+Importing 'GUID: cbb2c58b71063e44db8291ea97974440 - Path: Assets/Platformer Assets/Platformer Assets/music - Importer: PreviewImporter' with importer (PreviewImporter)
+Imported 'GUID: cbb2c58b71063e44db8291ea97974440' -> (Import Result ID: '62936d654c41ca0cc3f5546258dd6e47') in 0.001 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=a891c75350ffe6e394f97cdda7576b00 DependenciesID=e48182d97da3b037b51cb92b4fd8095c StaticDependenciesID=32429e0f1b95359c1031af10061d7317 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 0
+========================================================================
+Received Prepare
+AcceleratorClientConnectionCallback - disconnected - :0
+Refreshing native plugins compatible for Editor in 2.40 ms, found 5 plugins.
+Unloading 24 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 24 unused Assets / (3.1 MB). Loaded Objects now: 8527.
+Memory consumption went from 367.0 MB to 363.9 MB.
+Total: 7.981600 ms (FindLiveObjects: 0.505500 ms CreateObjectMapping: 0.144200 ms MarkObjects: 6.696500 ms  DeleteObjects: 0.344200 ms)
+
+Prepare: number of updated asset objects reloaded= 0
+========================================================================
+Received Import Request.
+  Time of request: 2026-12-17T02:24:43.347872Z
+  Time since last request: 42.5946326 seconds.
+  importAddress: GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B
+Importing 'GUID: 8c9cfa26abfee488c85f1582747f6a02 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B' with importer (ScriptedImporter : UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B)
+Imported 'GUID: 8c9cfa26abfee488c85f1582747f6a02' -> (Import Result ID: 'b7b86215be9b8b6b76b410d0880743db') in 0.060 seconds [static and dynamic dependencies]. Details - ImportResultOutputID=66116cc0b8667dc29a607ad09f3088ac DependenciesID=1adedbf4a1199b21dbc0f5a17e5ff453 StaticDependenciesID=1a7a472a672478f75bc4643bf68c3b91 
+Number of updated asset objects reloaded before import = 0
+Number of asset objects unloaded after import = 1
+Editor requested this worker to shutdown with reason: Editor is closing down
+AcceleratorClientConnectionCallback - disconnected - :0
+AssetImportWorker is now disconnected from the server
+Process exiting
+[ExitDontLaunchBugReporter] Exiting without the bug reporter. Application will exit with return code 0

@@ -1,0 +1,698 @@
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 40108)
+VBCSCompiler prewarm took 7.39 ms
+[Licensing::Module] Trying to connect to existing licensing client channel...
+Built from '6000.6/respin/6000.6.0f1-fa21a270ab12' branch; Version is '6000.6.0f1 (f7f8ed4d1e24) revision 16251117'; Using compiler version '194234433'; Build Type 'Release'
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw" at "2026-12-17T02:34:23.987543Z"
+OS: 'Windows 11  (10.0.26300) Core' Language: 'en' Physical Memory: 32456 MB
+BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
+System  architecture: x64
+Process architecture: x64
+Date: 2026-12-17T02:34:23Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 42508, path: "C:/Program Files/WindowsApps/UnityTechnologies.UnityHub_4.0.3.65535_x64__2vrhnee42bhxm/app/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.19.0+4cc3dda
+  Session Id:              364eee353b0e405784ef4b3052a6bda9
+  Correlation Id:          44b1f56ee2ada5cb358db2d728700e17
+  External correlation Id: 3189784493010601894
+  Machine Id:              Pt26JtnfFhh6oQv1gWN6/5TWVyM=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-rainw" (connect: 0.00s, validation: 0.00s, handshake: 0.06s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-rainw-notifications" at "2026-12-17T02:34:24.0467167Z"
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated the access token 7zlkuCmYtn...
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] License group:
+  Id: 2476042017699-UnityPersXXXX
+  Product: Unity Personal
+  Type: Assigned
+  Expiration: Unlimited
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.00
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Module] Licensing Background thread has ended after 0.07s
+
+COMMAND LINE ARGUMENTS:
+C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Unity.exe
+-projectpath
+C:\Users\rainw\Desktop\unity projects\platformer 2
+-acceptSoftwareTermsForThisRunOnly
+-useHub
+-hubIPC
+-cloudEnvironment
+production
+-licensingIpc
+LicenseClient-rainw
+-hubSessionId
+53f3bbf5-d544-447b-8fa3-3da9d15af934
+-accessToken
+7zlkuCmYtncmvkViE2YW1U_dsQaJB9OcUyeSDOmC9K0002f
+Successfully changed project path to: C:\Users\rainw\Desktop\unity projects\platformer 2
+C:/Users/rainw/Desktop/unity projects/platformer 2
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gfx=262144"
+    "memorysetup-remapper-allocator-initial-capacity=32768"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-main-allocator-mimalloc-enabled=1"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+Player connection [9896]  Target information:
+
+Player connection [9896]  * "[IP] 192.168.1.143 [Port] 55504 [Flags] 2 [Guid] 2669859206 [EditorId] 2669859206 [Version] 1048832 [Id] WindowsEditor(7,wandamaximoff) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+
+Player connection [9896] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [9896] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Input System module state changed to: Initialized.
+[Physics::Module] Initialized fallback backend.
+[Physics::Module] Id: 0xdecafbad
+[Package Manager] Connected to IPC stream "Upm-44220" after 0.2 seconds.
+[Licensing::Client] Successfully resolved entitlement details
+Library Redirect Path: Library/
+Initialising UDS system complete:
+  - System type: Client
+  - Resource namespace: cfdc57d98483fcb666522cad0442de31
+  - Shared memory size: 1073741824
+  - Command buffer id: 1052576
+  - Command buffer size: 8192
+  - Hashmap size: 4194304
+  - Service connected: false
+Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Tools/Unity.DataStore.exe 
+Unity Data Store artifact dir = Library/DataStore, working dir = C:/Users/rainw/Desktop/unity projects/platformer 2[Physics::Module] Selected backend.
+[Physics::Module] Name: PhysX
+[Physics::Module] Id: 0xf2b8ea05
+[Physics::Module] SDK Version: 4.1.2
+[Physics::Module] Integration Version: 1.0.0
+[Physics::Module] Threading Mode: Multi-Threaded
+Unity Data Store running and initialised
+Initialize engine version: 6000.6.0f1 (f7f8ed4d1e24)
+[EntityIdStore] init: VM path (explicit commit), pageSize=4096, blockCount=1048576, entitiesPerBlock=256, slots reserved=4294967296 bytes
+[Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path C:/Users/rainw/Desktop/unity projects/platformer 2/Assets
+[D3D12 Device Filter] Vendor Name: NVIDIA
+[D3D12 Device Filter] Device Name: NVIDIA GeForce RTX 4070 Laptop GPU
+[D3D12 Device Filter] Driver Version: 32.0.16.2124
+[D3D12 Device Filter] Feature Level: 12.2
+[D3D12 Device Filter] Graphics Memory: 7948 MB
+[D3D12 Device Filter] Processor Count: 32
+[D3D12 Device Filter] Device Type: Discrete
+GfxDevice: creating device client; kGfxThreadingModeSplitJobs
+d3d12: failed to query info queue interface (0x80004002).
+Direct3D:
+    Version:         Direct3D 12 [level 12.2]
+    Renderer:        NVIDIA GeForce RTX 4070 Laptop GPU (ID=0x2860)
+    Vendor:          NVIDIA
+    VRAM:            7948 MB
+    App VRAM Budget: 7180 MB
+    Driver:          32.0.16.2124
+Initialize mono
+Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/Managed'
+Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
+Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56220
+CodeReloadManager initialized
+ImportWorker Server TCP listen port: 0
+AcceleratorClientConnectionCallback - disconnected - :0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.0f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.002305 seconds.
+Native extension for WindowsStandalone target not found
+Package Manager log level set to [2]
+ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  0.846 seconds
+Domain Reload Profiling: 1427ms
+	BeginReloadAssembly (147ms)
+		CreateAndSetChildDomain (15ms)
+	RebuildCommonClasses (5ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (74ms)
+	LoadAllAssembliesAndSetupDomain (337ms)
+		LoadAssemblies (128ms)
+		TypeCache.Refresh (222ms)
+			TypeCache.ScanAssembly (207ms)
+		AnalyzeDomain (1ms)
+	FinalizeReload (847ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (111ms)
+			ProcessInitializeOnLoadAttributes (180ms)
+			ProcessInitializeOnLoadMethodAttributes (275ms)
+[Licensing::Client] Successfully resolved entitlement details
+Application.AssetDatabase Initial Refresh Start
+[Package Manager] Restoring resolved packages state from cache
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Registered 71 packages:
+  Packages from [https://packages.unity.com]:
+    com.unity.2d.animation@16.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.animation@147f6a6d9e7f)
+    com.unity.2d.aseprite@6.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.aseprite@ab909e3e9b5f)
+    com.unity.2d.psdimporter@15.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.psdimporter@3ef8178676f6)
+    com.unity.2d.spriteshape@16.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.spriteshape@42798c9d35d3)
+    com.unity.2d.tilemap.extras@9.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.tilemap.extras@598e8b65eaae)
+    com.unity.2d.tooling@4.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.tooling@92c2769ac09c)
+    com.unity.collab-proxy@2.13.6 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.collab-proxy@4628d2ba6ea4)
+    com.unity.ide.rider@3.0.38 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ide.rider@1f60b3138684)
+    com.unity.ide.visualstudio@2.0.26 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ide.visualstudio@a99d56dec63f)
+    com.unity.inputsystem@1.20.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.inputsystem@7a4e1a2a8194)
+    com.unity.learn.iet-framework@6.0.7 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.learn.iet-framework@96330db47073)
+    com.unity.visualscripting@1.9.12 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.visualscripting@4edfcc09512f)
+    com.unity.settings-manager@2.1.1 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.settings-manager@0b8638c5ce86)
+    com.unity.2d.common@15.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.common@b779c433ed47)
+    com.unity.searcher@4.9.5 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.searcher@a463122f2c00)
+    com.unity.profiling.core@1.0.3 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.profiling.core@8a49f7027d06)
+    com.unity.nuget.mono-cecil@1.11.6 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.nuget.mono-cecil@ecb9724e46ff)
+  Built-in packages:
+    com.unity.2d.sprite@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.sprite@947350d67f82)
+    com.unity.2d.tilemap@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.2d.tilemap@639ca1d99254)
+    com.unity.render-pipelines.universal@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.render-pipelines.universal@8457e85b8184)
+    com.unity.test-framework@1.8.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.test-framework@7a3849e09bd0)
+    com.unity.timeline@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.timeline@281d5f7e7d7d)
+    com.unity.ugui@2.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ugui@23caec89ae27)
+    com.unity.modules.accessibility@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.accessibility)
+    com.unity.modules.adaptiveperformance@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.adaptiveperformance)
+    com.unity.modules.ai@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.ai)
+    com.unity.modules.androidjni@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.androidjni)
+    com.unity.modules.animation@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.animation)
+    com.unity.modules.assetbundle@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.assetbundle)
+    com.unity.modules.audio@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.audio)
+    com.unity.modules.cloth@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.cloth)
+    com.unity.modules.director@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.director)
+    com.unity.modules.imageconversion@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.imageconversion)
+    com.unity.modules.imgui@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.imgui)
+    com.unity.modules.jsonserialize@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.jsonserialize)
+    com.unity.modules.particlesystem@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.particlesystem)
+    com.unity.modules.physics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.physics)
+    com.unity.modules.physics2d@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.physics2d)
+    com.unity.modules.physicscore2d@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.physicscore2d)
+    com.unity.modules.screencapture@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.screencapture)
+    com.unity.modules.terrain@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.terrain)
+    com.unity.modules.terrainphysics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.terrainphysics)
+    com.unity.modules.tetgen@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.tetgen)
+    com.unity.modules.tilemap@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.tilemap)
+    com.unity.modules.timelinefoundation@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.timelinefoundation)
+    com.unity.modules.ui@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.ui)
+    com.unity.modules.uielements@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.uielements)
+    com.unity.modules.umbra@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.umbra)
+    com.unity.modules.unityanalytics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unityanalytics)
+    com.unity.modules.unitywebrequest@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequest)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequestaudio)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequesttexture)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.unitywebrequestwww)
+    com.unity.modules.vectorgraphics@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.vectorgraphics)
+    com.unity.modules.vehicles@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.vehicles)
+    com.unity.modules.video@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.video)
+    com.unity.modules.wind@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.wind)
+    com.unity.modules.xr@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.xr)
+    com.unity.modules.subsystems@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.subsystems)
+    com.unity.modules.hierarchycore@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.modules.hierarchycore)
+    com.unity.ext.nunit@2.1.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.ext.nunit@0198eae3b53e)
+    com.unity.render-pipelines.core@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.render-pipelines.core@2d66c71e606e)
+    com.unity.shadergraph@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.shadergraph@ef6135652377)
+    com.unity.render-pipelines.universal-config@17.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.render-pipelines.universal-config@561422b74439)
+    com.unity.editorcoroutines@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.editorcoroutines@8cd72baa102a)
+    com.unity.mathematics@1.4.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.mathematics@8306a64d0cd6)
+    com.unity.collections@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.collections@10fff0607388)
+    com.unity.graph-authoring@1.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.graph-authoring@cfd2588851ee)
+    com.unity.burst@2.0.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.burst@626e66ab421b)
+    com.unity.test-framework.performance@6.6.0 (location: C:\Users\rainw\Desktop\unity projects\platformer 2\Library\PackageCache\com.unity.test-framework.performance@0a60b857a52e)
+[Subsystems] No new subsystems found in resolved package list.
+[Package Manager] Done registering packages in 0.03 seconds
+Starting: C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\Tools\BuildPipeline\bee_backend.exe --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: C:/Users/rainw/Desktop/unity projects/platformer 2
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
+warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
+      Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.0f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
+ExitCode: 0 Duration: 0s358ms
+[ 970/1265  0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.32 seconds), 1 items updated, 1265 evaluated
+AssetDatabase: script compilation time: 0.871244s
+Begin MonoManager ReloadAssembly
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.34 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  1.146 seconds
+Domain Reload Profiling: 2526ms
+	BeginReloadAssembly (369ms)
+		DisableScriptedObjects (28ms)
+		CreateAndSetChildDomain (164ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (17ms)
+	initialDomainReloadingComplete (68ms)
+	LoadAllAssembliesAndSetupDomain (916ms)
+		LoadAssemblies (489ms)
+		TypeCache.Refresh (239ms)
+			TypeCache.ScanAssembly (223ms)
+		AnalyzeDomain (115ms)
+			BuildScriptInfoCaches (103ms)
+			ResolveRequiredComponents (10ms)
+	FinalizeReload (1147ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (116ms)
+			ProcessInitializeOnLoadAttributes (477ms)
+			ProcessInitializeOnLoadMethodAttributes (267ms)
+			AfterProcessingInitializeOnLoad (12ms)
+		AwakeInstancesAfterBackupRestoration (31ms)
+Starting new worker id: 0 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW0.log
+
+Asset Pipeline Refresh (id=3594426b445d2c6468fc34bb93c81f75): Total: 4.246 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=1774 ms
+		Asset DB Callback time: managed=33 ms, native=30 ms
+		Scripting: domain reloads=1, domain reload time=1453 ms, compile time=874 ms, other=81 ms
+		Project Asset Count: scripts=1708, non-scripts=3526
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 32.239ms
+	ApplyChangesToAssetFolders: 0.832ms
+	Scan: 182.791ms
+	Collect global state as custom dependencies: 22.145ms
+	CategorizeScriptCompilationAssets: 59.287ms
+	ProcessAssetsWithTransientArtifactChanges: 87.704ms
+	CategorizeAssets: 71.927ms
+	CompileScripts: 873.578ms
+	ImportOutOfDateAssets: 1167.590ms (1157.455ms without children)
+		UnloadImportedAssets: 0.583ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.930ms
+		ImportSchedulerStart: 8.580ms
+	PostProcessAllAssets: 33.085ms
+		MonoPostProcessAllAssets: 33.028ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 15.539ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 2.168ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.864ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 1.139ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.799ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.652ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.331ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.271ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.217ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.197ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.197ms
+			SyncVS.PostprocessSyncProject 0.104ms
+	UnloadStreamsBegin: 1.846ms
+	PersistCurrentRevisions: 0.153ms
+	GenerateScriptTypeHashes: 1.786ms
+	GenerateScriptTypeSerializationHashes: 3.123ms
+	Untracked: 1685.756ms
+
+Application.AssetDatabase Initial Refresh End
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Scanning for USB devices : 4.763ms
+Initializing Unity extensions:
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+[MODES] Loading mode Default (0) for mode-current-id-platformer 2
+Unloading 28 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Assets/Scenes/SampleScene.unity'
+	Deserialize:            12.061 ms
+	Integration:            51.345 ms
+	Integration of assets:  0.047 ms
+	Thread Wait Time:       0.015 ms
+	Total Operation Time:   63.468 ms
+Unloading 7531 unused Assets / (9.1 MB). Loaded Objects now: 8824.
+Memory consumption went from 456.6 MB to 447.5 MB.
+Total: 11.173000 ms (FindLiveObjects: 0.628600 ms CreateObjectMapping: 0.370800 ms MarkObjects: 6.134000 ms  DeleteObjects: 3.744700 ms)
+
+[LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+[LAYOUT] About to save layout C:\Users\rainw\Desktop\unity projects\platformer 2\UserSettings\Layouts\default-6000.dwlt
+[LAYOUT] About to save layout C:/Users/rainw/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
+[MODES] ModeService[default].InitializeCurrentMode
+[MODES] ModeService[default].RaiseModeChanged(default, default)
+This project uses Input Manager, which is marked for deprecation. To manage input in your project, use the <a href="https://docs.unity3d.com/Packages/com.unity.inputsystem@latest">Input System package</a> instead.
+<RI> Initializing input.
+Using Windows.Gaming.Input
+<RI> Input initialized.
+[Project] Loading completed in 9.598 seconds
+	Project init time: 				7.656 seconds
+		Template init time: 		0.000 seconds
+		Package Manager init time: 		0.242 seconds
+		Asset Database init time: 		0.806 seconds
+		Global illumination init time: 	0.003 seconds
+		Assemblies load time: 			1.474 seconds
+		Unity extensions init time: 	0.044 seconds
+		Asset Database refresh time: 	4.247 seconds
+	Scene opening time: 			1.673 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1797474873567,"processId":44220,"projectLoad":9.5981326,"projectInit":7.6560201,"templateInit":0.0,"packageManagerInit":0.2417426,"assetDatabaseInit":0.8059851,"globalIlluminationInit":0.0029218,"assembliesLoad":1.4743467,"unityExtensionsInit":0.0436308,"assetDatabaseRefresh":4.2467142,"sceneOpening":1.6725205}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1797474873567,"processId":44220,"editorVersion":"6000.6.0f1 (f7f8ed4d1e24)","branch":"6000.6/respin/6000.6.0f1-fa21a270ab12","buildType":"Release","platform":"Windows"}
+Worker ready: AssetImportWorkerHW0 0
+Reloading assemblies due to reload request.
+Reloading assemblies after forced synchronous recompile.
+Begin MonoManager ReloadAssembly
+[Licensing::Client] Successfully resolved entitlement details
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
+Refreshing native plugins compatible for Editor in 2.49 ms, found 5 plugins.
+Native extension for WindowsStandalone target not found
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
+ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
+Scripting: successfully reloaded assembly
+- Finished resetting the current domain, in  2.253 seconds
+Domain Reload Profiling: 3405ms
+	BeginReloadAssembly (777ms)
+		DisableScriptedObjects (203ms)
+		CreateAndSetChildDomain (154ms)
+	RebuildCommonClasses (13ms)
+	RebuildNativeTypeToScriptingClass (18ms)
+	initialDomainReloadingComplete (78ms)
+	LoadAllAssembliesAndSetupDomain (267ms)
+		LoadAssemblies (172ms)
+		TypeCache.Refresh (9ms)
+		AnalyzeDomain (30ms)
+			ResolveRequiredComponents (26ms)
+	FinalizeReload (2254ms)
+		SetupLoadedEditorAssemblies (0ms)
+			BeforeProcessingInitializeOnLoad (226ms)
+			ProcessInitializeOnLoadAttributes (549ms)
+			ProcessInitializeOnLoadMethodAttributes (122ms)
+			AfterProcessingInitializeOnLoad (7ms)
+		AwakeInstancesAfterBackupRestoration (798ms)
+No restricted APIs configured; Validation skipped.
+Checking 18 assemblies for restricted APIs found 0 usage(s) in 3 ms
+Refreshing native plugins compatible for Editor in 3.14 ms, found 5 plugins.
+
+Asset Pipeline Refresh (id=2ed06791a42199244be67e67f389c293): Total: 4.773 seconds - Initiated by StopAssetImportingV2(ForceSynchronousImport | ForceDomainReload)
+	(Values over 0.05ms)
+	Summary:
+		Imports: total=0 (actual=0, local cache=0, cache server=0)
+		Asset DB Process Time: managed=0 ms, native=2628 ms
+		Asset DB Callback time: managed=578 ms, native=352 ms
+		Scripting: domain reloads=1, domain reload time=1211 ms, compile time=2 ms, other=0 ms
+		Project Asset Count: scripts=1708, non-scripts=3526
+		Asset File Changes: new=0, changed=0, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokePackagesCallback: 2.193ms
+	ApplyChangesToAssetFolders: 0.266ms
+	Collect global state as custom dependencies: 3.797ms
+	ProcessAssetsWithTransientArtifactChanges: 215.158ms
+	CategorizeAssets: 68.012ms
+	CompileScripts: 1.871ms
+	ImportOutOfDateAssets: 2268.923ms (2263.187ms without children)
+		CollectScriptTypesHashes: 1.331ms
+		ReloadNativeAssets: 1.002ms
+		UnloadImportedAssets: 3.486ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 1.011ms
+		ImportSchedulerStart: 0.213ms
+	PostProcessAllAssets: 920.765ms
+		AssemblyValidation.PostprocessAllAssets 22.875ms
+		SpriteAtlasDatabase.OnAssetPostprocessCallback 17.287ms
+		PostProcessCallbackCreateDeferredMaterials 16.315ms
+		RaytracingShaderImportPostprocess 12.390ms
+		ShaderAssetModifiedCallback 8.640ms
+		SpeedTreeImporter.PostprocessAllAssets 8.366ms
+		ComputeShaderImportPostprocess 8.032ms
+		BlockShaderImporter.PostprocessAllAssets 3.566ms
+		LocalizationDatabase.AssetDatabasePostprocessCallback 2.934ms
+		XRBuildSystem.XRAssetImported 0.759ms
+		MonoPostProcessAllAssets: 575.297ms
+			ShaderGraphAssetPostProcessor.OnPostprocessAllAssets 182.377ms
+			AssetPostprocessor.OnPostprocessAllAssets 63.266ms
+			PostProcessor.OnPostprocessAllAssets 49.279ms
+			MaterialPostprocessor.OnPostprocessAllAssets 39.380ms
+			InputActionJsonNameModifierAssetProcessor.OnPostprocessAllAssets 35.422ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 35.140ms
+			AssetChangedListener.OnPostprocessAllAssets 29.632ms
+			TextAssetPostProcessor.OnPostprocessAllAssets 23.887ms
+			SpriteSlicePostprocessor.OnPostprocessAllAssets 17.610ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 16.440ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 5.674ms
+			BuilderAssetPostprocessor.OnPostprocessAllAssets 5.604ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 4.762ms
+			RetainedModeAssetPostprocessor.OnPostprocessAllAssets 1.921ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.645ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 1.188ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.866ms
+			SpriteEditorTexturePostprocessor.OnPostprocessAllAssets 0.654ms
+			ArtifactBrowserPostProcessor.OnPostprocessAllAssets 0.650ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.493ms
+			StyleCatalogPostProcessor.OnPostprocessAllAssets 0.443ms
+			SpriteShapeAssetPostProcessor.OnPostprocessAllAssets 0.427ms
+			UVCSAssetPostprocessor.OnPostprocessAllAssets 0.343ms
+			AssetEvents.OnPostprocessAllAssets 0.338ms
+			AudioMixerPostprocessor.OnPostprocessAllAssets 0.337ms
+			SpeedTreePostProcessor.OnPostprocessAllAssets 0.311ms
+			TMPro_TexturePostProcessor.OnPostprocessAllAssets 0.307ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.263ms
+			ThemePostprocessor.OnPostprocessAllAssets 0.258ms
+			SyncVS.PostprocessSyncProject 0.208ms
+			SpriteLibraryAssetPostprocessor.OnPostprocessAllAssets 0.186ms
+			ConfigAssetsTracker.OnPostprocessAllAssets 0.179ms
+			PSDImportPostProcessor.OnPostprocessAllAssets 0.148ms
+			SamplePostprocessor.OnPostprocessAllAssets 0.147ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.132ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.131ms
+			ScenarioDriftAssetsTracker.OnPostprocessAllAssets 0.110ms
+			AssetReloadNotifier.OnPostprocessAllAssets 0.106ms
+			AudioContainerPostProcessor.OnPostprocessAllAssets 0.099ms
+			PSDImporterAssetPostProcessor.OnPostprocessAllAssets 0.097ms
+			AssetProcessor.OnPostprocessAllAssets 0.069ms
+	PostAssetChangesProfiler: 9.269ms
+	GatherAllCurrentPrimaryImportResultRevisions: 0.862ms
+	UnloadStreamsBegin: 2.030ms
+	PersistCurrentRevisions: 0.153ms
+	GenerateScriptTypeHashes: 4.055ms
+	GenerateScriptTypeSerializationHashes: 6.627ms
+	Untracked: 1244.392ms
+
+Created GICache directory at C:/Users/rainw/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.017s, timestamps: [11.154 - 11.171]
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "7zlkuCmY"... (expires: 2026-12-17T03:45:25Z)
+UPID Received '83ca183f-05da-4a4c-bc13-d422cab79028'.
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+Start Indexing on Editor startup
+[Indexing] Starting Initial Indexing for Assets
+Asset Pipeline Refresh (id=33054b8cfe242db45af0bd8f8073bf58): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Request Asset Garbage Collect because used heap size increased from 447.3 MB to 0.69 GB, exceeding the threshold of 256.0 MB.
+Unloading 4 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 6907 unused Assets / (19.5 MB). Loaded Objects now: 10450.
+Memory consumption went from 0.69 GB to 0.67 GB.
+Total: 18.462300 ms (FindLiveObjects: 1.490500 ms CreateObjectMapping: 0.374300 ms MarkObjects: 11.879400 ms  DeleteObjects: 4.414000 ms)
+
+TrimDiskCacheJob: Current cache size 0mb
+Asset Pipeline Refresh (id=4cadd37c6fb25c44a8a10d7877b40eed): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Asset Pipeline Refresh (id=4b2beb7e98a90ef4e97e9a2e9820b95a): Total: 0.004 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.20 ms, found 5 plugins.
+Asset Pipeline Refresh (id=6ef4af74ae34af344ac030cc07123d48): Total: 0.093 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting new worker id: 1 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: cc9cb18e63c5c9a4cb381e0a76a415ab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e22b8c9d02a4e5f39257ea67c9784cc5') in 0.1806841 seconds
+Starting new worker id: 2 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW2.log
+[Worker0] Imported GUID: 6f4a7734496e96947ad2ecf66280b1d4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cf7833b9d840485a3063579ef3a7b6fc') in 0.0234128 seconds
+[Worker0] Imported GUID: 8990ef29331235d428bb634eac4c11ec - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e5efd13ab0c7052e919199e8ada2080d') in 0.0343121 seconds
+[Worker0] Imported GUID: 2aa31c00afd24e8488869c49ef55898c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e5d3dd70648e17c2da82ff24a2d773a0') in 0.0345119 seconds
+[Worker0] Imported GUID: 8cdac4c35fa76ba488d83802e331b74b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6a06f45232d0da6ba825f94e9ddd4340') in 0.0261862 seconds
+[Worker0] Imported GUID: 34b214fcca37b4c49ab9c35f3055df6b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd1a348940bbccb23787afd32aba85237') in 0.0196222 seconds
+[Worker0] Imported GUID: 6e317827db173f740b6c5a42bd20d909 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '263c864f08a5aee67b1b8d33411e2f83') in 0.0165949 seconds
+[Worker0] Imported GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '25da0bb4b41e28dcda72e22f4e42670e') in 0.025816 seconds
+[Worker0] Imported GUID: 12fb84a1e104d804aa3869ad6ebb3056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '39d8f8d93f2ab6454d395eccbb47ecb3') in 0.0222125 seconds
+[Worker0] Imported GUID: 3e82177e836100b4f82599eae091bbf3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '70f75f53904ce7b44673ec2469a620ea') in 0.0178122 seconds
+[Worker0] Imported GUID: 1988e737d1a38b74ca5a6693b0388056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c5fe9afb50641c16c357bd982b7a64c5') in 0.0206307 seconds
+[Worker0] Imported GUID: f4dfd218f27b1194da8cc2f4390b0c4a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '053c964d0aad7518120795a9d9415924') in 0.020994 seconds
+[Worker0] Imported GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiJump.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fb1d2feda4fb1ae6306f811322fd5f2c') in 0.0237043 seconds
+[Worker0] Imported GUID: 29ac2872c99c159499c8629c394bd1f0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows/ShadowDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '376a3939643652155d74449f42d369e9') in 0.0181473 seconds
+[Worker0] Imported GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e08d744475eabdc744e2b07b62367326') in 0.0142648 seconds
+[Worker0] Imported GUID: 771992a8378034841b6d152614824cc7 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9f54eac67935ff75bdaf614b9d0258b4') in 0.0291668 seconds
+[Worker0] Imported GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '52565695eceacc07659c6755a486e09d') in 0.0199525 seconds
+[Worker0] Imported GUID: fa4515fa1b86c704190d2e88297a0a8b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9982868f70995fcfb5f53c8677de3d46') in 0.0194067 seconds
+[Worker0] Imported GUID: f8bcad36fb12e6c4998ce7a8b0c782e0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '98913c0d861d2f037ec943e005cca3b2') in 0.0134771 seconds
+[Worker0] Imported GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiWalk.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '695f96cdf378425fe59b940a25df1a5b') in 0.0204418 seconds
+[Worker0] Imported GUID: bd8a20b1a43460b49bd5f7195a4d174f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/YetiDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '46072b2eed5cff461bc46d1343897c9f') in 0.0250992 seconds
+[Worker0] Imported GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d519d07f1dde9139b65c9e979f8ad6e') in 0.0138042 seconds
+[Worker0] Imported GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '44f0c56cc452ea9dc17da7c57a6a0a09') in 0.0192198 seconds
+[Worker0] Imported GUID: 7957cac18927aa94dbffb26323bc7e10 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/yeti.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c515ce3e1713b77f35cf64d23a6c2298') in 0.0152493 seconds
+[Worker0] Imported GUID: 65d4fa4cb2e85f643942c11a519dabb4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Monsters/Yeti/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '27627940fdd7eb0a7a4f507faa63f4fa') in 0.0147858 seconds
+Refreshing native plugins compatible for Editor in 3.18 ms, found 5 plugins.
+Asset Pipeline Refresh (id=f7307929b3aa14743b99602db84d7cfc): Total: 0.081 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Worker ready: AssetImportWorkerHW1 1
+Worker ready: AssetImportWorkerHW2 2
+[Worker0] Imported GUID: a0d6a5c628af6b54988a23802228b702 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '948fad186647b3463609571bdfe65590') in 0.0250585 seconds
+[Worker0] Imported GUID: 05a52a24bde641844a5b1f7da8d9f763 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7424d54d8130c5814bb3895d223059c1') in 0.0180202 seconds
+[Worker0] Imported GUID: cdc68f2810f87b149b67bae963df0c45 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '49c5775dd7b15a694e1cc3d8f24b8a4d') in 0.0187649 seconds
+[Worker0] Imported GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '51f615e155f82203a34c8438d5457a0c') in 0.0217246 seconds
+[Worker0] Imported GUID: 7687635e00e538040b74e735a679ab84 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatFlyIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ed3bfdea949ec6e455611485c38b4126') in 0.0223464 seconds
+[Worker0] Imported GUID: 40da86297401cbf4095301f13c09904c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e508784077a6a17aa227940ebce5759b') in 0.0205078 seconds
+[Worker0] Imported GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7157aa101dc5e19c5ad68b7ce495f5ba') in 0.0188848 seconds
+[Worker0] Imported GUID: 0d6a25d18589d0c4c8549e00bcd415b3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8a6f93410de7d9796ad0a249c8568b15') in 0.0188152 seconds
+[Worker0] Imported GUID: c484a33c0860ce142a2198fd6bea201b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatSleep.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '7626da1f9160d5c815e3253891968011') in 0.0197772 seconds
+[Worker0] Imported GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'dd15913abe8a55b8a896d1b5adadd7fa') in 0.0242184 seconds
+[Worker0] Imported GUID: 3c27f952ed62b82488777221faf3cbd2 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/Bat 1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '170137b47a6dfe8cc86ef018b1137317') in 0.0163961 seconds
+[Worker0] Imported GUID: 7141061f4b5b2804ba54010b4344a3bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatFlyIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '11ddaf9a71052519f1421a9332bf9fd4') in 0.0209416 seconds
+[Worker0] Imported GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd697b17c550d37c40b7fcb491fa33fd6') in 0.0167502 seconds
+[Worker0] Imported GUID: ae9dc769722a0a548a7cf8b6d2fff854 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs/BatAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '97a2cd1d5ea2f763a118dfe59eae04bc') in 0.0204654 seconds
+[Worker0] Imported GUID: 9fb10a2f791c8b94483758a6c0363d67 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat 2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '72d26d32c049e0fba72eebafe2ada204') in 0.0187253 seconds
+[Worker0] Imported GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '11af8c314cac159aeaa1045e96d6f55a') in 0.0180562 seconds
+[Worker0] Imported GUID: 29280a086d2bca744877c4bcfd06ecab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8334b7ef33b11326cb455980b824ac65') in 0.0156806 seconds
+[Worker0] Imported GUID: 3943d2a29a3407448bd8d5326a4b7775 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/BatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '50e5f7682472abceceb442f98dbede55') in 0.0271369 seconds
+[Worker0] Imported GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd64e2c66fa34e85391708a1ca3682652') in 0.0152002 seconds
+[Worker0] Imported GUID: f061857aa931ae64482607f7dc0ccd7a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ccf43533ed99aa0d69978ed57a936d07') in 0.019173 seconds
+[Worker0] Imported GUID: e44b0dba87686ea47ba6d9d5b8b4da96 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts/Bat/_Shadows/ShadowBatDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '026b07d5ec02d624ed18cf91d4b651a2') in 0.01959 seconds
+[Worker0] Imported GUID: 1f784f662acce194ebaea1a9eb4ce577 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Minifantasy_Creatures_v3.3_Free_Version/Beasts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '929047a07d5cb9be97f69827e9e7e786') in 0.0171386 seconds
+Refreshing native plugins compatible for Editor in 3.32 ms, found 5 plugins.
+Asset Pipeline Refresh (id=e6fdbc9a8a4beb84893f158311edd051): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=65396d78fb8094a418f33587640ab80f): Total: 0.013 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 3.07 ms, found 5 plugins.
+Asset Pipeline Refresh (id=11514463915072044a6a54b568f02dbc): Total: 0.065 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting new worker id: 3 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW3.log
+[Worker0] Imported GUID: 05a52a24bde641844a5b1f7da8d9f763 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5cfa71d534883d5f89ff491c51dc79c9') in 0.0174467 seconds
+Starting new worker id: 4 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW4.log
+[Worker0] Imported GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '620d7fbfdc761d37fccc3633f464ef48') in 0.0248286 seconds
+[Worker0] Imported GUID: 7687635e00e538040b74e735a679ab84 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/BatFlyIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '66dc88efbb62d3b9ad48fa5a7df04b87') in 0.0218679 seconds
+[Worker0] Imported GUID: 40da86297401cbf4095301f13c09904c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e5f6c9ae54eafd709296b06fb119f6de') in 0.0183455 seconds
+[Worker0] Imported GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1df0a37fbba23266cdc46fe936312e36') in 0.0191038 seconds
+[Worker0] Imported GUID: 0d6a25d18589d0c4c8549e00bcd415b3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c6a092c530b7044b967984b166058d27') in 0.0167471 seconds
+[Worker0] Imported GUID: c484a33c0860ce142a2198fd6bea201b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatSleep.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1b669777f33b240262957cf1b25cb12c') in 0.019939 seconds
+[Worker1] Imported GUID: cdc68f2810f87b149b67bae963df0c45 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '40a80f7527dc6f0bb2a97ed7ebda787b') in 0.1514916 seconds
+[Worker1] Imported GUID: 3c27f952ed62b82488777221faf3cbd2 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/Bat 1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'fde79e27bd02cbcdd1999687d107e426') in 0.0201643 seconds
+[Worker2] Imported GUID: a0d6a5c628af6b54988a23802228b702 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/BatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0657be2bf91d87546a28997928c67d14') in 0.1723214 seconds
+[Worker0] Imported GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4d83e07ca319adc5169ec50cf94cdf66') in 0.0227461 seconds
+[Worker2] Imported GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f63b8ac4014783b2c886d00c6fdbf94d') in 0.0153818 seconds
+[Worker0] Imported GUID: ae9dc769722a0a548a7cf8b6d2fff854 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '82bebe9eac74100ce8fb93d33e7980d0') in 0.0188362 seconds
+[Worker1] Imported GUID: 7141061f4b5b2804ba54010b4344a3bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs/BatFlyIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '863b745fed9c06bfd175fd040489d462') in 0.0213291 seconds
+[Worker2] Imported GUID: 9fb10a2f791c8b94483758a6c0363d67 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/bat 2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4c9935fa2acf955b725d5678bdf7bfff') in 0.0196768 seconds
+[Worker1] Imported GUID: 29280a086d2bca744877c4bcfd06ecab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '555e96f21a8411b8cb69afd5717d3a88') in 0.0143412 seconds
+[Worker0] Imported GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6e3d1356d9e05f97264c8851670c06c3') in 0.0161347 seconds
+[Worker1] Imported GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9f4b2f2a2df48edf71ff38457262f610') in 0.0125106 seconds
+[Worker0] Imported GUID: f061857aa931ae64482607f7dc0ccd7a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b3a73f76db6ff75ce61d933b8bc609cf') in 0.0147959 seconds
+[Worker2] Imported GUID: 3943d2a29a3407448bd8d5326a4b7775 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/BatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '122f5332688afc034cbdcd10df5cc7a3') in 0.0230121 seconds
+[Worker0] Imported GUID: 1f784f662acce194ebaea1a9eb4ce577 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c93277055431aaa10c99e658d6e47fb0') in 0.0127254 seconds
+[Worker1] Imported GUID: e44b0dba87686ea47ba6d9d5b8b4da96 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows/ShadowBatDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ccd4e0cc19aed07c851cca4ec26986da') in 0.0164793 seconds
+Worker ready: AssetImportWorkerHW3 3
+Worker ready: AssetImportWorkerHW4 4
+Refreshing native plugins compatible for Editor in 3.24 ms, found 5 plugins.
+Asset Pipeline Refresh (id=56da0d0679d15a642a691a11c9e2d3ac): Total: 0.073 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+[Worker0] Imported GUID: 6f4a7734496e96947ad2ecf66280b1d4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '771d5bd45e93f9b169d9428a7db24bc1') in 0.0166192 seconds
+[Worker1] Imported GUID: 8990ef29331235d428bb634eac4c11ec - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f0be6684f5457ecda003e4a29dab62ca') in 0.0317772 seconds
+[Worker0] Imported GUID: 2aa31c00afd24e8488869c49ef55898c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd5f7bd65462ba8ed57df56eb1283a1af') in 0.0241479 seconds
+[Worker2] Imported GUID: cc9cb18e63c5c9a4cb381e0a76a415ab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '18d0dd01de151aa72e77ee7238e082f4') in 0.0539038 seconds
+[Worker0] Imported GUID: 34b214fcca37b4c49ab9c35f3055df6b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cbaec7d3f987bff42604a6bbb6dafdfe') in 0.019086 seconds
+[Worker1] Imported GUID: 8cdac4c35fa76ba488d83802e331b74b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2f3ae848b8ec91b5f592d99ff201d53e') in 0.0317176 seconds
+[Worker2] Imported GUID: 6e317827db173f740b6c5a42bd20d909 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4e45b2fa55915ad562d86793e58ccbc7') in 0.0187851 seconds
+[Worker0] Imported GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9a4d5c8527e6ac92806202de73e19a8c') in 0.021113 seconds
+[Worker1] Imported GUID: 12fb84a1e104d804aa3869ad6ebb3056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '443ecc86c7f726ef511f1d80d48dde41') in 0.0235224 seconds
+[Worker2] Imported GUID: 3e82177e836100b4f82599eae091bbf3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9cd698db289a29d845021a829df3479f') in 0.0210469 seconds
+[Worker0] Imported GUID: 1988e737d1a38b74ca5a6693b0388056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '954bcb53fe3f4a368f67dbb2a104b2fb') in 0.020944 seconds
+[Worker1] Imported GUID: f4dfd218f27b1194da8cc2f4390b0c4a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1cb210174fde3463ab3ccc0b0eb5898b') in 0.0206352 seconds
+[Worker2] Imported GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiJump.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '32ad783786ce93e3f2bfe860c97a19a4') in 0.0234147 seconds
+[Worker0] Imported GUID: 29ac2872c99c159499c8629c394bd1f0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows/ShadowDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f0ff5f2418a126016c29ce14399b02d0') in 0.0178572 seconds
+[Worker1] Imported GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4ea91e66ed5a4cc3a6ecffd137a0662c') in 0.0158848 seconds
+[Worker0] Imported GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3c1cac0b488c1a2f8ca8651548a9442f') in 0.0162934 seconds
+[Worker1] Imported GUID: fa4515fa1b86c704190d2e88297a0a8b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9fa54f39df2823b626bf16f935edaa0f') in 0.0238106 seconds
+[Worker2] Imported GUID: 771992a8378034841b6d152614824cc7 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8a6d9365716e8c2c8d1694b81de41ef7') in 0.0330123 seconds
+[Worker0] Imported GUID: f8bcad36fb12e6c4998ce7a8b0c782e0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '976da06c4e7f7e5284ae9144c8b21257') in 0.0175739 seconds
+[Worker0] Imported GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '66ea29ee00b83adb8fc2ebf48d6b5b3a') in 0.0149751 seconds
+[Worker1] Imported GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiWalk.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bb3d01d29602896eb7a879aee03154cc') in 0.0235614 seconds
+[Worker2] Imported GUID: bd8a20b1a43460b49bd5f7195a4d174f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/YetiDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e27364551153c62d6f75799d0c376e17') in 0.0252568 seconds
+[Worker1] Imported GUID: 7957cac18927aa94dbffb26323bc7e10 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/yeti.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bda3132f722baa60992fba390828af62') in 0.0188951 seconds
+[Worker2] Imported GUID: 65d4fa4cb2e85f643942c11a519dabb4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4995cc27bdc3fa799fb3ab5b1688303b') in 0.0155916 seconds
+[Worker0] Imported GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Monsters/Yeti/_GIFs/YetiIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '74cf48e5dfad0498c4499a3d2775fd34') in 0.0218028 seconds
+Refreshing native plugins compatible for Editor in 3.16 ms, found 5 plugins.
+Asset Pipeline Refresh (id=772ad03718a855f43a74dc0266d20504): Total: 0.072 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=bf75aea70a3bf4a4aa51fc3259d55769): Total: 0.013 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+[Worker4] Imported GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Beasts/Bat/_Shadows - Importer: PreviewImporter -> (ImportResultId: '23af8f02d88a48eae0875f41efa1d946') in 0.0301464 seconds
+Refreshing native plugins compatible for Editor in 2.87 ms, found 5 plugins.
+Asset Pipeline Refresh (id=09df28f39de44fa4b8405db2786cdb22): Total: 0.064 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting new worker id: 5 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW5.log
+[Worker2] Imported GUID: 05a52a24bde641844a5b1f7da8d9f763 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cc39307b7aa16ed25898d0ea34ad8c88') in 0.0209964 seconds
+Starting new worker id: 6 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW6.log
+[Worker0] Imported GUID: c4b687816ea357f4aac49a627d15b3ea - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9cfc0623cab2046a428a8ecb4a5e3424') in 0.0211117 seconds
+[Worker1] Imported GUID: 7687635e00e538040b74e735a679ab84 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/BatFlyIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9eeadad4317e3cd4d02cb573be609886') in 0.0237628 seconds
+[Worker1] Imported GUID: 0d6a25d18589d0c4c8549e00bcd415b3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '23ded898e92d99db0c86a621eb8621f1') in 0.0162716 seconds
+[Worker0] Imported GUID: ea7fdeb58ad886247a183f955714e53b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/bat.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '73cc969b83e53e9cf107607e3cc0c5b8') in 0.0192741 seconds
+[Worker2] Imported GUID: 40da86297401cbf4095301f13c09904c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4cc96d566d27f3aa3cc7ea098c5c63f4') in 0.0240861 seconds
+[Worker0] Imported GUID: b01b38381a64d54498ccaafccfadce7d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatFly.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'e46615d2862010a967ce7d5a3a5fa61c') in 0.0213484 seconds
+[Worker1] Imported GUID: c484a33c0860ce142a2198fd6bea201b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatSleep.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b99a3bf7a9203836c5389ef81870f123') in 0.025098 seconds
+[Worker2] Imported GUID: 3c27f952ed62b82488777221faf3cbd2 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/Bat 1.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'dbe5da8971367b018d26baffafdd1d90') in 0.0184796 seconds
+[Worker1] Imported GUID: 934e1b5cf10408f49b5eb1dfe8e9162e - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'f50e268a21e88a733f374a8a6e71b010') in 0.0179854 seconds
+[Worker0] Imported GUID: 7141061f4b5b2804ba54010b4344a3bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatFlyIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '12ec11a0fa8f3c241b6e94d58e246e4e') in 0.022491 seconds
+[Worker2] Imported GUID: ae9dc769722a0a548a7cf8b6d2fff854 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs/BatAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '18b3d79d2575cef1d79e690f64a26080') in 0.0242701 seconds
+[Worker1] Imported GUID: 9fb10a2f791c8b94483758a6c0363d67 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/bat 2.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0dcef511a191f0c01952166671b3a419') in 0.022128 seconds
+[Worker0] Imported GUID: e996459421ff92a48bfb0df17b9cc69f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/bat.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '55c43bc6d361716cfe43922b7c6a2807') in 0.0194264 seconds
+[Worker2] Imported GUID: 29280a086d2bca744877c4bcfd06ecab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4d29705a586a6866c149f98ac40ca806') in 0.0163596 seconds
+[Worker0] Imported GUID: 5ea7a9c6039c0b6459aad7078bfaa852 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '67a8ac9d5eca6defc4f0bb351f171b35') in 0.0160853 seconds
+[Worker2] Imported GUID: f061857aa931ae64482607f7dc0ccd7a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '88400d4eb70e80b612f3e738d8fdd746') in 0.0176486 seconds
+[Worker1] Imported GUID: 3943d2a29a3407448bd8d5326a4b7775 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/BatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd12997b80e1d691f932bf76e50cf664b') in 0.0271785 seconds
+[Worker0] Imported GUID: e44b0dba87686ea47ba6d9d5b8b4da96 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1f62802a576e167191738d61d97784d6') in 0.0212088 seconds
+[Worker4] Imported GUID: a0d6a5c628af6b54988a23802228b702 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/BatDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9d2cb610389cca14fa3aba99ec5716aa') in 0.1705589 seconds
+[Worker3] Imported GUID: cdc68f2810f87b149b67bae963df0c45 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Bat/_Shadows/ShadowBatSleep.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6310cd8dbf0150f2799acaa09e6b1766') in 0.1708674 seconds
+Worker ready: AssetImportWorkerHW5 5
+Worker ready: AssetImportWorkerHW6 6
+Refreshing native plugins compatible for Editor in 2.89 ms, found 5 plugins.
+Asset Pipeline Refresh (id=f76330dbbf8f194429d8186e1e22117f): Total: 0.076 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=9b64b853bc3c7e34ab4df4e8975049be): Total: 0.012 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Refreshing native plugins compatible for Editor in 2.95 ms, found 5 plugins.
+Asset Pipeline Refresh (id=7d68cdeb18e3e8b48acb9124d0ce0a11): Total: 0.066 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Starting new worker id: 7 with log in C:/Users/rainw/Desktop/unity projects/platformer 2/Logs/AssetImportWorkerHW7.log
+[Worker1] Imported GUID: 6e317827db173f740b6c5a42bd20d909 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5f3a100ad5523eeb129799637a8a9e69') in 0.0223319 seconds
+[Worker2] Imported GUID: 6f4a7734496e96947ad2ecf66280b1d4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9b21f7372f88d76ab7a85ffdbf9d5c2f') in 0.0247372 seconds
+[Worker0] Imported GUID: 8cdac4c35fa76ba488d83802e331b74b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'aa30476c5c25f3573b838a65e4f30a9b') in 0.0286905 seconds
+[Worker3] Imported GUID: 8990ef29331235d428bb634eac4c11ec - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5489862179d8af66a82282b4c15f6449') in 0.0458388 seconds
+[Worker1] Imported GUID: 3b3b9c278ea0c04468a13a9a887e291b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiAttack.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '8c1315f39f4e5b311041270bc72ef37b') in 0.0234684 seconds
+[Worker0] Imported GUID: 3e82177e836100b4f82599eae091bbf3 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'bf543245b6789ad1402b604a974f4f7a') in 0.0208277 seconds
+[Worker2] Imported GUID: 12fb84a1e104d804aa3869ad6ebb3056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiDmg.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ae2dc778f9256a240335d3ba2342dcdc') in 0.0283911 seconds
+[Worker1] Imported GUID: f4dfd218f27b1194da8cc2f4390b0c4a - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowAttack.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'cc944379eed8890cc2b4800019464eef') in 0.0246536 seconds
+[Worker3] Imported GUID: 1988e737d1a38b74ca5a6693b0388056 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowWalk.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3d8e1e2af12417abb211b16980278c6b') in 0.0272412 seconds
+[Worker4] Imported GUID: cc9cb18e63c5c9a4cb381e0a76a415ab - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiIdle.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '1375ee3116766072d0d3d3376ff9cf14') in 0.0764738 seconds
+[Worker2] Imported GUID: 29ac2872c99c159499c8629c394bd1f0 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4161f700ee4f74d4f5c212cbbcbd1d47') in 0.0272122 seconds
+[Worker0] Imported GUID: 5641c884aaf9f9340bc8b2c9d7b2638f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiJump.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'a0d32778fba2ea7f977a8d0bb0d9cedd') in 0.0343365 seconds
+[Worker1] Imported GUID: edd176722014b0c40971f5deabbfd2bc - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '2f5a8165f4720992c19065f784e5b35c') in 0.0199488 seconds
+[Worker4] Imported GUID: db24bba6ee87ff34f8bf767e48606cad - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/yeti walk.anim - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '45ff6c5f6144e9bd1bc9e08ff5f581cf') in 0.0283608 seconds
+[Worker3] Imported GUID: 771992a8378034841b6d152614824cc7 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiJump.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'ce26ba90883da7b59b37f87a797cd8b1') in 0.0355925 seconds
+[Worker0] Imported GUID: 97e2805bd9c54184b8a4b981c4507f8d - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiWalk.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '3da0730d93a279626ffde659355fd6f2') in 0.0256665 seconds
+[Worker2] Imported GUID: fa4515fa1b86c704190d2e88297a0a8b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiDie.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '5ebca192570096ce805517f4afdcb0a5') in 0.0374082 seconds
+[Worker4] Imported GUID: 02aec1944dd968b4da06cd2c3207fef9 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_AnimationInfo.txt - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '9eaaaf7c9f25eb1ca104c50aeb897926') in 0.0162267 seconds
+[Worker1] Imported GUID: bd8a20b1a43460b49bd5f7195a4d174f - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d369308c682084990511bee7f08d0ef') in 0.0297438 seconds
+[Worker0] Imported GUID: 7957cac18927aa94dbffb26323bc7e10 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/yeti.controller - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'b425150ec0b850bdd8045fd52b354c0e') in 0.0218464 seconds
+[Worker3] Imported GUID: 7c711962f1edb1d40aee9cc7b6fe1fce - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_GIFs/YetiIdle.gif - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'c60e58000a316f42d8130f4ca6020731') in 0.0281757 seconds
+[Worker2] Imported GUID: 65d4fa4cb2e85f643942c11a519dabb4 - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '55b35b45681fd1b10284b1547b622dad') in 0.0216845 seconds
+[Worker6] Imported GUID: 34b214fcca37b4c49ab9c35f3055df6b - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/_Shadows/ShadowDmg.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '6ccadf1dc52f84c112bbe9218f1ac0ce') in 0.1958702 seconds
+[Worker5] Imported GUID: 2aa31c00afd24e8488869c49ef55898c - Path: Assets/Platformer Assets/Platformer Assets/sprites/Yeti/YetiDie.png - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '4e366f11575add974d8f6fd2dba8a0f1') in 0.1961096 seconds
+Worker ready: AssetImportWorkerHW7 7
+Refreshing native plugins compatible for Editor in 3.44 ms, found 5 plugins.
+Asset Pipeline Refresh (id=8b804e0a76033f04691380fc06e13f11): Total: 0.077 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=d9b7bbd4d4e963b42bf954b6f9e67641): Total: 0.013 seconds - Initiated by RefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=89a756f42853fc144ba365463fc05893): Total: 0.006 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: 'ad6ca2034549a8dd6f88c2e2fb528c97') in 0.005 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=1aedbe56ae62f321fe459982db2fa012 StaticDependenciesID=e9a43e809c5953780a851aff477bfce8 
+Refreshing native plugins compatible for Editor in 2.09 ms, found 5 plugins.
+Asset Pipeline Refresh (id=c7b2fefda3cacb042ab818a26aeadbd3): Total: 0.034 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Asset Pipeline Refresh (id=21b24f4c60a396c4983e1ddd602b048a): Total: 0.005 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+[Worker5] Imported GUID: c1d870384c7ed3c49b30d01278bf3949 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/Advanced_Pressed_mini.png - Importer: PreviewImporter -> (ImportResultId: 'd32295b3d1b79278aad1ddc3eb5a1f2e') in 0.0670645 seconds
+[Worker7] Imported GUID: b356b95f05b77cf49a1b8241134f44c4 - Path: Packages/com.unity.render-pipelines.core/Editor/Lighting/Icons/Advanced_UnPressed_mini.png - Importer: PreviewImporter -> (ImportResultId: '633b98502317bc42b854df37df5be2dd') in 0.0889352 seconds
